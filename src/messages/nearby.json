@@ -1,0 +1,1441 @@
+{
+  "labels": {
+    "en": {
+      "title": "Nearby places to visit",
+      "intro": "Explore Ohrid’s old town and plan separate trips along the lake and into Galičica.",
+      "all": "All nearby places",
+      "categories": {
+        "churches": "Churches",
+        "archaeology": "Archaeological sites",
+        "museums": "Museums",
+        "civic": "Public spaces",
+        "religious": "Mosques and religious sites",
+        "nature": "Nature and trails"
+      },
+      "map": "Search this place on Google Maps",
+      "manager": "Management and visitor information",
+      "checked": "Source checked",
+      "history": "History",
+      "details": "What to look for",
+      "visit": "Getting there and planning a visit",
+      "photo": "Photography",
+      "faq": "Frequently asked question",
+      "related": "Nearby stops",
+      "kaneo": "St. John at Kaneo",
+      "photoPlaceholder": "Site photo pending verification"
+    },
+    "mk": {
+      "title": "Места за посета во близина",
+      "intro": "Истражете го стариот Охрид и планирајте посебни излети крај езерото и на Галичица.",
+      "all": "Сите места во близина",
+      "categories": {
+        "churches": "Цркви",
+        "archaeology": "Археолошки локалитети",
+        "museums": "Музеи",
+        "civic": "Јавни простори",
+        "religious": "Џамии и верски места",
+        "nature": "Природа и патеки"
+      },
+      "map": "Пребарајте го местото на Google Maps",
+      "manager": "Управување и информации за посетители",
+      "checked": "Изворот е проверен на",
+      "history": "Историја",
+      "details": "Што да погледнете",
+      "visit": "Пристап и планирање на посетата",
+      "photo": "Фотографирање",
+      "faq": "Често прашање",
+      "related": "Други станици во близина",
+      "kaneo": "Свети Јован Канео",
+      "photoPlaceholder": "Фотографијата од местото е во подготовка"
+    },
+    "zh": {
+      "title": "周边游览",
+      "intro": "探索奥赫里德老城，再安排湖畔与加利奇察国家公园的短途行程。",
+      "all": "查看所有周边景点",
+      "categories": {
+        "churches": "历史教堂",
+        "archaeology": "考古遗址",
+        "museums": "博物馆",
+        "civic": "公共空间",
+        "religious": "清真寺与宗教遗迹",
+        "nature": "自然与步道"
+      },
+      "map": "在 Google 地图搜索此地点",
+      "manager": "管理与参观信息",
+      "checked": "来源核对日期",
+      "history": "历史",
+      "details": "建筑与看点",
+      "visit": "交通与参观安排",
+      "photo": "拍摄建议",
+      "faq": "常见问题",
+      "related": "附近景点",
+      "kaneo": "卡内奥圣约翰教堂",
+      "photoPlaceholder": "地点实景照片待补"
+    }
+  },
+  "places": [
+    {
+      "slug": "saint-sophia",
+      "category": "churches",
+      "map": "Church of Saint Sophia Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "copy": {
+        "en": {
+          "title": "Saint Sophia in Ohrid",
+          "intro": "The former cathedral brings Ohrid’s medieval history into a stop on the lower old-town route.",
+          "history": "Saint Sophia served as the cathedral of the Archbishopric of Ohrid. During Ottoman rule the building was used as a mosque and its frescoes were covered. Conservation work after the Second World War uncovered and preserved the paintings.",
+          "details": "Look for the west-end galleries and brickwork before focusing on the interior frescoes. The exterior and wall paintings represent different phases of the building’s history.",
+          "visit": "Walk inland from the Kaneo shore toward the lower old town. Pair the church with the Robev House along the lower streets before climbing toward the theatre.",
+          "photo": "Photograph the exterior from the church precinct. Ask staff before photographing frescoes and follow any restrictions on flash.",
+          "q": "Is this the same church as Kaneo?",
+          "a": "No. Saint Sophia is in the lower old town. Saint John at Kaneo stands on a separate lakeside cliff.",
+          "manager": "The Diocese of Debar and Kičevo is the local Macedonian Orthodox point of contact for worship and church visits. Confirm opening and photography with the church attendant."
+        },
+        "mk": {
+          "title": "Света Софија во Охрид",
+          "intro": "Некогашната катедрала е важна станица во долниот дел на стариот град.",
+          "history": "Света Софија била катедрала на Охридската архиепископија. Во османлискиот период била користена како џамија, а фреските биле покриени. По Втората светска војна тие биле откриени и конзервирани.",
+          "details": "Погледнете ги галериите и ѕидаријата на западната страна, па посветете внимание на фреските. Надворешноста и ѕидното сликарство потекнуваат од различни фази.",
+          "visit": "Од брегот кај Канео одете кон долниот дел на стариот град. Поврзете ја посетата со Куќата на Робевци пред искачувањето кон театарот.",
+          "photo": "Фотографирајте ја надворешноста од дворот. За фреските прашајте ги вработените и почитувајте ги правилата за блиц.",
+          "q": "Дали е ова црквата на Канео?",
+          "a": "Не. Света Софија е во долниот стар град, а Свети Јован Канео е на посебна карпа над езерото.",
+          "manager": "Дебарско-кичевската епархија е локалниот контакт на МПЦ за богослужба и црковна посета. За пристап и фотографирање прашајте и на влезот."
+        },
+        "zh": {
+          "title": "奥赫里德圣索菲亚教堂",
+          "intro": "这座昔日主教座堂适合安排在奥赫里德老城低处的步行路线上。",
+          "history": "圣索菲亚曾是奥赫里德总教区的主教座堂。奥斯曼时期，建筑曾改作清真寺，壁画被覆盖。二战后的修复工作揭出了壁画并加以保护。",
+          "details": "先观察西侧廊道和砖砌细部，再看室内壁画。建筑外部与壁画反映的是不同历史阶段。",
+          "visit": "从卡内奥湖岸向老城低处走，可顺路参观罗贝夫家族故居，再上坡去古剧场。",
+          "photo": "可在教堂院内拍摄建筑外观。拍壁画前请询问工作人员，并遵守闪光灯规定。",
+          "q": "它和卡内奥山崖上的教堂是同一座吗？",
+          "a": "不是。圣索菲亚位于老城低处，卡内奥圣约翰教堂则立在另一处临湖山崖上。",
+          "manager": "德巴尔—基切沃教区是马其顿东正教会在当地的礼拜及教堂参访咨询机构。开放与拍摄安排请同时向现场人员确认。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    },
+    {
+      "slug": "ancient-theatre",
+      "category": "archaeology",
+      "map": "Ancient Theatre of Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Ancient Theatre of Ohrid",
+          "intro": "Stone seating on the eastern slope marks the ancient theatre below Samuel’s Fortress.",
+          "history": "The theatre dates to the Hellenistic era. It links the ancient city of Lychnidos with the landscape of the present old town.",
+          "details": "The seats follow the shape of the slope. Pause at a side where both the curve of the rows and the open space below are visible.",
+          "visit": "Walk uphill from Saint Sophia or approach from Upper Gate. Check the event programme if visiting for a performance and allow time for cobbled slopes.",
+          "photo": "Frame the seating from a permitted side path to show the terraces. If a stage is in use, follow the organiser’s photo rules.",
+          "q": "Does a site visit include an evening performance?",
+          "a": "Check the event organiser separately for performance tickets and access arrangements.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Антички театар во Охрид",
+          "intro": "Камените седишта на источната падина го означуваат античкиот театар под Самуиловата тврдина.",
+          "history": "Театарот потекнува од хеленистичкиот период. Тој го поврзува античкиот Лихнид со денешниот стар град.",
+          "details": "Редовите ја следат падината. Застанете странично на дозволено место за да се видат и лакот на седиштата и просторот под нив.",
+          "visit": "Од Света Софија продолжете угорно или пријдете од Горна порта. За претстава проверете ја програмата и оставете време за калдрмата.",
+          "photo": "Фотографирајте ги терасите од дозволена странична патека. При настан важат правилата на организаторот.",
+          "q": "Дали посетата вклучува вечерна претстава?",
+          "a": "За влез и билети за претстава проверете кај организаторот на настанот.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德古剧场",
+          "intro": "萨缪尔堡垒下方的东坡上，层层石座标出古剧场的位置。",
+          "history": "剧场可追溯到希腊化时期，是把古城利赫尼多斯和今天的奥赫里德老城联系起来的一处遗迹。",
+          "details": "石座顺坡排列。从允许通行的侧面停下来，可同时看清弧形座席和下方的空地。",
+          "visit": "可从圣索菲亚教堂上坡，也可从老城上门进入。若专程看演出，请先查活动安排，并给石板坡路留出时间。",
+          "photo": "从允许通行的侧路拍摄，较容易表现石座的层次。演出时遵守主办方拍摄规定。",
+          "q": "参观剧场就能观看当晚的演出吗？",
+          "a": "演出票和入场安排请另向活动主办方核实。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "samuel-fortress",
+      "category": "archaeology",
+      "map": "Tsar Samuel Fortress Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Samuel’s Fortress in Ohrid",
+          "intro": "Climb above the old town for defensive architecture and a view across the lake basin.",
+          "history": "The hilltop fortress is associated with Tsar Samuel and medieval Ohrid. Its walls make the strategic position of the town easier to understand.",
+          "details": "Compare the enclosure with the slope below. Views from permitted lookout points place the roofline, lakeshore and surrounding hills in the same landscape.",
+          "visit": "From the Ancient Theatre, follow signs uphill to the fortress. A second stop at Plaošnik on the descent gives a different view of the ridge.",
+          "photo": "Photograph the walls from the approach before shooting the panorama from an open visitor area. Stay behind barriers around exposed masonry.",
+          "q": "Can I see the walls without taking the rampart stairs?",
+          "a": "The approach lets you see the exterior walls. Confirm access to the upper areas with the institute if stairs are a concern.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Самуилова тврдина во Охрид",
+          "intro": "Искачете се над стариот град за да ги видите одбранбените ѕидини и езерската котлина.",
+          "history": "Тврдината на врвот е поврзана со цар Самуил и средновековниот Охрид. Ѕидините помагаат да се разбере стратешката положба на градот.",
+          "details": "Споредете го оградениот простор со падината. Од дозволените видиковци се гледаат покривите, брегот и околните ридови.",
+          "visit": "Од Античкиот театар следете ги патоказите угорно. На спуштање, Плаошник нуди друг поглед на ридот.",
+          "photo": "Фотографирајте ги ѕидините од приодот, а панорамата од отворен простор за посетители. Почитувајте ги оградите.",
+          "q": "Може ли да ги видам ѕидините без скалите?",
+          "a": "Надворешните ѕидини се гледаат од приодот. Прашајте го музејот за пристап до горните делови.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德萨缪尔堡垒",
+          "intro": "走到老城上方，可看防御城墙，也可俯瞰湖盆。",
+          "history": "山顶堡垒与沙皇萨缪尔和中世纪奥赫里德有关。城墙的位置有助于理解老城为何建在这片坡地。",
+          "details": "把围墙与墙外的山坡对照着看。在开放的观景处，同一视野内能看见老城屋顶、湖岸与周围山丘。",
+          "visit": "从古剧场沿指示上坡到堡垒。下坡时可顺访普拉奥什尼克，从另一处观察山脊。",
+          "photo": "可先在入口方向拍城墙，再到开放的访客区域拍全景。请留在护栏以内。",
+          "q": "不爬城墙台阶也能看见堡垒吗？",
+          "a": "从通往入口的路就能看到外墙。如需了解上层通行条件，请向博物馆确认。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "robev-house",
+      "category": "museums",
+      "map": "House of Robev Family Tsar Samoil 62 Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Robev Family House in Ohrid",
+          "intro": "A historic townhouse at 62 Tsar Samoil Street is both a museum and a lesson in the old town’s architecture.",
+          "history": "The Robev house represents nineteenth-century urban building in Ohrid. Today the Institute and Museum of Ohrid presents museum material in the house.",
+          "details": "Look at how the upper storeys project over the stone base. The façade is a useful point of comparison with the houses along the same street.",
+          "visit": "From Saint Sophia take Tsar Samoil Street toward the square. Identify number 62 and check the seasonal museum schedule before relying on an interior visit.",
+          "photo": "View the upper floors from across the lane while keeping the street clear. Ask at the desk about indoor photography.",
+          "q": "Where should I check the opening hours?",
+          "a": "Use the Institute and Museum’s branch listing for the House of Robev Family. Its main office hours cover a different building.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Куќата на Робевци во Охрид",
+          "intro": "Градската куќа на улица Цар Самоил бр. 62 е и музеј и пример за староградска архитектура.",
+          "history": "Куќата на Робевци е пример за охридското градско градителство од XIX век. Денес Завод и музеј – Охрид во неа изложува музејски материјал.",
+          "details": "Погледнете како горните катови излегуваат над каменото приземје. Споредете ја фасадата со соседните куќи на истата улица.",
+          "visit": "Од Света Софија тргнете по Цар Самоил кон плоштадот. Побарајте го бројот 62 и проверете го сезонскиот распоред за внатрешна посета.",
+          "photo": "Погледнете ги катовите од спротивната страна без да го попречувате преминот. Внатре прашајте за фотографирање.",
+          "q": "Каде да го проверам работното време?",
+          "a": "Проверете ја страницата на Заводот и музејот за Куќата на Робевци. Работното време на управата се однесува на друга зграда.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德罗贝夫家族故居",
+          "intro": "沙皇萨缪尔街 62 号的历史住宅兼作博物馆，可在此观察老城民居。",
+          "history": "罗贝夫故居是奥赫里德十九世纪城市住宅的代表。今天，奥赫里德文物保护研究所和博物馆在故居内展示馆藏。",
+          "details": "观察楼层如何从石砌底层向外挑出，再拿这座故居和同街其他老宅比较。",
+          "visit": "从圣索菲亚沿沙皇萨缪尔街向广场走，留意 62 号门牌。入内前请查该馆分季开放公告。",
+          "photo": "可站在巷道另一侧拍上层立面，注意给行人留出通路。室内拍摄请先询问。",
+          "q": "应在哪里查看开放时间？",
+          "a": "请查奥赫里德文物保护研究所和博物馆的罗贝夫故居分馆资料。机构办公时间对应另一座建筑。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Robevi_House_Ohrid%2C_Macedonia%2C_detail.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Robevi_House_Ohrid,_Macedonia,_detail.jpg",
+          "author": "BrankaVV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Exhibition detail inside the Robev Family House",
+            "mk": "Детаљ од поставката во Куќата на Робевци",
+            "zh": "罗贝夫家族故居馆内展览细节"
+          }
+        }
+      ],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "museum-on-water",
+      "category": "museums",
+      "map": "Museum on Water Bay of Bones Gradishte Peshtani North Macedonia",
+      "source": "https://muzejohrid.mk/museum-on-water/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Bay of Bones Museum on Water",
+          "intro": "A reconstructed pile-dwelling settlement in Gradishte shows what underwater archaeology revealed along the lake’s eastern shore.",
+          "history": "The Ohrid museum carried out underwater research in the bay between 1997 and 2005. It later reconstructed part of the settlement to show how prehistoric buildings stood over the water.",
+          "details": "Compare the platforms, supporting posts and roofs as you walk through the museum. The displays interpret an archaeological site below the modern structures.",
+          "visit": "Plan the visit as a separate outing from Kaneo. Use the road toward Peshtani and Gradishte and confirm return transport in advance if travelling without a car.",
+          "photo": "Use a permitted spot on the visitor walkway to show the line of posts against the lake. Leave room for visitors crossing the walkways.",
+          "q": "Are the huts the original prehistoric buildings?",
+          "a": "The visible buildings are reconstructions. Archaeological remains were investigated underwater.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Музеј на вода во Заливот на коските",
+          "intro": "Реконструираната наколна населба кај Градиште прикажува што открила подводната археологија на источниот брег.",
+          "history": "Охридскиот музеј спроведувал подводни истражувања во заливот од 1997 до 2005 година. Подоцна реконструирал дел од населбата за да покаже како праисториските градби стоеле над водата.",
+          "details": "Споредете ги платформите, потпорните столбови и покривите. Поставката го толкува археолошкиот локалитет под денешните градби.",
+          "visit": "Планирајте посебна посета од Канео. Одете по патот кон Пештани и Градиште и однапред проверете го враќањето ако сте без автомобил.",
+          "photo": "Од дозволено место на посетителската патека фотографирајте ги столбовите наспроти езерото. Оставете простор за минување.",
+          "q": "Дали куќарките се оригиналните праисториски градби?",
+          "a": "Видливите градби се реконструкции. Археолошките остатоци биле истражувани под вода.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "白骨湾水上博物馆",
+          "intro": "格拉迪什泰的水上聚落复原展，介绍奥赫里德湖东岸的水下考古。",
+          "history": "奥赫里德博物馆于 1997 至 2005 年间多次在湾内开展水下调查，后来重建部分聚落，以展示史前房屋如何架在水面之上。",
+          "details": "沿参观路线比较平台、立柱和屋顶。眼前的复原建筑是用来解释其下方的考古遗址。",
+          "visit": "建议从卡内奥另安排一次短途出行，沿去佩什塔尼和格拉迪什泰的公路前往。若不开车，应提前确认返程交通。",
+          "photo": "站在允许停留的栈道位置，拍出立柱沿湖排列的角度。狭窄处应给其他访客留出通路。",
+          "q": "眼前的小屋是史前保留下来的原物吗？",
+          "a": "能看到的房屋是复原建筑。遗址的考古调查是在水下进行的。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "ohrid-icon-gallery",
+      "category": "museums",
+      "map": "Icon Gallery Klimentov Univerzitet Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Icon Gallery of Ohrid",
+          "intro": "A museum collection of icons opposite Holy Mother of God Peribleptos.",
+          "history": "Ohrid’s icon collection preserves movable works of sacred art. The museum has separately documented a mosaic icon depicting Christ on the throne.",
+          "details": "Use the gallery to look closely at how icons are made and displayed, then compare them with images painted directly on the walls inside Peribleptos if that church is open.",
+          "visit": "From Upper Gate continue toward Peribleptos. Look for the separate Icon Gallery entrance on Klimentov Univerzitet Street and check its museum listing.",
+          "photo": "For a visit record, use a photo of the gallery entrance or the surrounding lane. Ask museum staff before photographing displayed icons.",
+          "q": "Is the gallery inside Peribleptos?",
+          "a": "The museum gallery and the church are separate stops across from one another.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Галерија на икони во Охрид",
+          "intro": "Музејска колекција на икони спроти Света Богородица Перивлепта.",
+          "history": "Охридската збирка чува подвижни дела на сакралната уметност. Музејот посебно ја документира мозаичната икона на Христос на престол.",
+          "details": "Погледнете како се изработени и поставени иконите, па споредете ги со сликите на ѕидовите во Перивлепта ако е отворена.",
+          "visit": "Од Горна порта продолжете кон Перивлепта. Побарајте го посебниот влез на улица Климентов универзитет и проверете го распоредот на музејот.",
+          "photo": "За спомен фотографирајте го влезот или околната улица. За фотографирање на иконите прашајте ги вработените.",
+          "q": "Дали галеријата е во Перивлепта?",
+          "a": "Музејската галерија и црквата се посебни места, едно спроти друго.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德圣像馆",
+          "intro": "圣母佩里夫莱普托斯教堂对面的博物馆分馆，专门展示圣像。",
+          "history": "奥赫里德馆藏中包括可移动的宗教艺术品。博物馆曾专题介绍一件描绘基督端坐宝座的马赛克圣像。",
+          "details": "在馆内观察圣像的制作与展示方式。如果对面的教堂开放，再进去看直接绘在墙上的图像。",
+          "visit": "从老城上门向圣母教堂走，在克利门特大学街找圣像馆的独立入口，并查看博物馆的分馆开放公告。",
+          "photo": "可拍入口或周围巷道留念。拍摄展品前请先问工作人员。",
+          "q": "圣像馆在圣母教堂里面吗？",
+          "a": "两处各有入口，位置相对，可以连续参观。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "plaosnik",
+      "category": "archaeology",
+      "map": "Plaoshnik Archaeological Site Church Saints Clement and Panteleimon Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Plaošnik in Ohrid",
+          "intro": "An archaeological plateau on the ridge above Kaneo, associated with Saint Clement of Ohrid.",
+          "history": "Plaošnik links early Christian remains with Clement’s medieval religious and literary legacy. The church dedicated to Saints Clement and Panteleimon stands within the wider archaeological site.",
+          "details": "Walk the permitted paths around the church to see how the plateau and visible remains fit together. Where mosaics are open to view, look for the patterns in each preserved area.",
+          "visit": "Climb from Kaneo using the signed pedestrian route or visit on the descent from Samuel’s Fortress. Confirm which parts of the site are open before making a special trip.",
+          "photo": "From a designated path, use a broad frame that shows the church and excavated areas in context. Keep outside fenced sections.",
+          "q": "Is Plaošnik the name of the church?",
+          "a": "Plaošnik names the wider site. The church there is Saints Clement and Panteleimon.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Плаошник во Охрид",
+          "intro": "Археолошко плато на ридот над Канео, поврзано со Свети Климент Охридски.",
+          "history": "Плаошник ги поврзува ранохристијанските остатоци со средновековното духовно и книжевно наследство на Климент. Црквата посветена на Свети Климент и Пантелејмон е дел од поширокиот локалитет.",
+          "details": "Одете по дозволените патеки околу црквата за да го видите односот меѓу платото и остатоците. Каде што мозаиците се видливи, забележете ги шарите.",
+          "visit": "Искачете се по означената пешачка патека од Канео или посетете го локалитетот на спуштање од тврдината. Проверете кои делови се отворени.",
+          "photo": "Од означената патека фотографирајте ги црквата и ископувањата во широк кадар. Останете надвор од оградените делови.",
+          "q": "Дали Плаошник е името на црквата?",
+          "a": "Плаошник е поширокиот локалитет. Тамошната црква е Свети Климент и Пантелејмон.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德普拉奥什尼克遗址",
+          "intro": "卡内奥上方山脊上的考古台地，与奥赫里德的圣克利门特有关。",
+          "history": "这里的早期基督教遗存与圣克利门特的中世纪宗教及文学传统相联。圣克利门特和圣潘捷列伊蒙教堂坐落在较大的考古遗址内。",
+          "details": "沿教堂周边开放步道观察台地与遗迹之间的关系。如开放观看马赛克，留意不同保存区域的纹样。",
+          "visit": "可从卡内奥按步行标识上坡，或从萨缪尔堡垒下坡时顺访。专程前往前，请先确认遗址开放范围。",
+          "photo": "站在指定步道，用广角把教堂和考古区纳入同一画面。请勿进入围栏内。",
+          "q": "普拉奥什尼克是教堂的名字吗？",
+          "a": "普拉奥什尼克是整片遗址。遗址内的教堂供奉圣克利门特和圣潘捷列伊蒙。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "upper-gate",
+      "category": "archaeology",
+      "map": "Upper Gate Gorna Porta Ohrid North Macedonia",
+      "source": "https://www.smartohrid.mk/en/tours/tura-1",
+      "publisher": "Smart Ohrid",
+      "copy": {
+        "en": {
+          "title": "Upper Gate of Ohrid",
+          "intro": "A preserved city gate marks the transition from the upper approaches to the lanes of the old town.",
+          "history": "Upper Gate is a surviving entrance of the medieval fortifications. It helps explain how movement into old Ohrid was channelled by the walls.",
+          "details": "Look first at the scale of the gateway and then at its relation to the walls and street. From here the nearby theatre and the high ridge are distinct stops.",
+          "visit": "Use Upper Gate as a wayfinding point between the Ancient Theatre and Peribleptos. Keep to the pedestrian edge of the passage where vehicles are moving.",
+          "photo": "Take photos from beside the approach to show the opening and masonry without standing in the passage.",
+          "q": "Is Upper Gate the entrance to Samuel’s Fortress?",
+          "a": "It is a city gate. Continue uphill to the fortress’s own entrance.",
+          "manager": "The NI Institute and Museum of Ohrid is the regional heritage contact. Ask the Municipality of Ohrid about public access. The available sources do not identify the site’s day-to-day custodian."
+        },
+        "mk": {
+          "title": "Горна порта во Охрид",
+          "intro": "Зачуваната градска порта го означува преминот од горниот приод кон уличките на стариот град.",
+          "history": "Горна порта е зачуван влез од средновековните утврдувања. Преку неа може да се разбере како ѕидините го насочувале движењето кон стариот Охрид.",
+          "details": "Погледнете ја големината на отворот и односот со ѕидовите и улицата. Театарот и тврдината се посебни станици.",
+          "visit": "Користете ја Горна порта за ориентација меѓу Античкиот театар и Перивлепта. Ако има возила, држете се до пешачкиот раб.",
+          "photo": "Фотографирајте од страна на приодот за да ги доловите отворот и ѕидаријата без да стоите во преминот.",
+          "q": "Дали Горна порта е влез во Самуиловата тврдина?",
+          "a": "Ова е градска порта. До посебниот влез на тврдината се продолжува угорно.",
+          "manager": "НУ Завод и Музеј – Охрид е регионален контакт за наследството. За јавен пристап прашајте ја Општина Охрид. Секојдневниот старател не е наведен во изворите."
+        },
+        "zh": {
+          "title": "奥赫里德老城上门",
+          "intro": "保存下来的城门连接老城高处的入口与内部街巷。",
+          "history": "上门是奥赫里德中世纪防御工事保存下来的一处入口，有助于理解城墙如何控制进出老城的路线。",
+          "details": "先看门洞的尺度，再观察门洞、城墙和街道的相对位置。古剧场与山脊高处的堡垒各是独立的停留点。",
+          "visit": "可把上门用作古剧场和圣母佩里夫莱普托斯教堂之间的定位点。有车经过时，请靠行人可通行的一侧。",
+          "photo": "从入口道路的侧面拍城门，把门洞和石墙一起纳入画面，避免站在通道中间。",
+          "q": "上门就是萨缪尔堡垒的入口吗？",
+          "a": "上门是老城城门。去堡垒应继续上坡，找到堡垒自己的入口。",
+          "manager": "奥赫里德文物保护研究所及博物馆负责区域文物保护咨询。公共通行可询问奥赫里德市政府，现有资料未明确此遗迹的日常管理方。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "manchevci-basilica",
+      "category": "archaeology",
+      "map": "Mancevci Early Christian Basilica Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/en/author/muzej-ohrid/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "copy": {
+        "en": {
+          "title": "Mančevci Basilica in Ohrid",
+          "intro": "Low walls and remains of a mosaic mark an early Christian basilica in the old town.",
+          "history": "Smart Ohrid dates the early Christian basilica to the fourth or fifth century. Its remains add an earlier layer to a walk dominated by medieval monuments.",
+          "details": "The surviving floor mosaic is a particular point of interest. Check from the public edge how the floor relates to the surviving wall lines.",
+          "visit": "Use the Mančevci stop on the Smart Ohrid route between Saint Sophia and the Ancient Theatre. View from the designated edge and respect any closure around the excavation.",
+          "photo": "Take a wide view from the boundary to preserve the relationship between the mosaic and walls. Avoid leaning over barriers to get closer.",
+          "q": "Is this the same excavation as Plaošnik?",
+          "a": "Mančevci is a separate old-town site. Plaošnik occupies a larger plateau farther up the hill.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Базиликата Манчевци во Охрид",
+          "intro": "Ниски ѕидови и остатоци од мозаик означуваат ранохристијанска базилика во стариот град.",
+          "history": "Smart Ohrid ја датира ранохристијанската базилика во IV или V век. Таа додава постар слој на прошетката низ средновековниот град.",
+          "details": "Зачуваниот поден мозаик е посебно интересен. Од јавниот раб погледнете го односот меѓу подот и остатоците од ѕидовите.",
+          "visit": "Следете ја станицата Манчевци на турата на Smart Ohrid меѓу Света Софија и Античкиот театар. Останете на означениот раб на ископот.",
+          "photo": "Сликајте поширок кадар од границата за да се видат и мозаикот и ѕидовите. Не наведнувајте се преку оградата.",
+          "q": "Дали е ова истиот ископ како Плаошник?",
+          "a": "Манчевци е посебен локалитет во стариот град. Плаошник е поголемо плато повисоко на ридот.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德曼切夫齐早期基督教巴西利卡遗址",
+          "intro": "老城里，矮墙和马赛克遗存标示着一座早期基督教巴西利卡的旧址。",
+          "history": "Smart Ohrid 将这座巴西利卡定在四至五世纪。在以中世纪建筑为主的老城路线上，这里提供了一个更早的历史断面。",
+          "details": "留意保存下来的地面马赛克。站在公众可到达的边界，看它与现存墙基的相对位置。",
+          "visit": "沿 Smart Ohrid 的路线，从圣索菲亚往古剧场走，寻找曼切夫齐一站。从指定边缘观看，遇考古区封闭请绕行。",
+          "photo": "可从边界取宽画幅，把马赛克与墙基一起拍入。不要越过护栏或探身取景。",
+          "q": "这就是普拉奥什尼克遗址吗？",
+          "a": "曼切夫齐是老城中的另一处遗址。普拉奥什尼克位于更高、更开阔的台地。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "peribleptos",
+      "category": "churches",
+      "map": "Holy Mother of God Peribleptos Church Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "copy": {
+        "en": {
+          "title": "Holy Mother of God Peribleptos in Ohrid",
+          "intro": "A late Byzantine church in the upper old town beside the Icon Gallery.",
+          "history": "Smart Ohrid dates the church’s frescoes to 1295. The church later housed the relics of Saint Clement after other major churches were converted during Ottoman rule.",
+          "details": "The interest is both the building’s setting on the terrace and the painted surfaces inside. Compare the frescoes with the portable icons in the separate gallery across the way.",
+          "visit": "Walk from Upper Gate toward Klimentov Univerzitet Street. Confirm church access independently of the gallery’s schedule before setting off.",
+          "photo": "Photograph the church from the permitted approach and ask at the entrance about interior images.",
+          "q": "Which stop should I use for the medieval wall paintings?",
+          "a": "The wall paintings are inside Peribleptos. For portable icons, look for the separate Icon Gallery.",
+          "manager": "The Diocese of Debar and Kičevo is the local Macedonian Orthodox point of contact for worship and church visits. Confirm opening and photography with the church attendant."
+        },
+        "mk": {
+          "title": "Света Богородица Перивлепта во Охрид",
+          "intro": "Доцновизантиска црква во горниот стар град, до Галеријата на икони.",
+          "history": "Smart Ohrid ги датира фреските во 1295 година. Подоцна во црквата биле пренесени моштите на Свети Климент откако други големи цркви биле пренаменети во османлискиот период.",
+          "details": "Погледнете ја положбата на црквата на платото и ѕидното сликарство внатре. Споредете ги фреските со подвижните икони во посебната галерија спроти црквата.",
+          "visit": "Од Горна порта одете кон улица Климентов универзитет. Проверете го пристапот до црквата посебно од распоредот на галеријата.",
+          "photo": "Фотографирајте од дозволениот приод. На влезот прашајте дали се дозволени фотографии внатре.",
+          "q": "Каде се средновековните ѕидни слики?",
+          "a": "Фреските се во Перивлепта. Подвижните икони се во посебната галерија.",
+          "manager": "Дебарско-кичевската епархија е локалниот контакт на МПЦ за богослужба и црковна посета. За пристап и фотографирање прашајте и на влезот."
+        },
+        "zh": {
+          "title": "奥赫里德圣母佩里夫莱普托斯教堂",
+          "intro": "位于老城高处、圣像馆旁的一座晚期拜占庭教堂。",
+          "history": "Smart Ohrid 将教堂壁画定年为 1295 年。奥斯曼时期，其他重要教堂改作他用后，圣克利门特的遗物曾迁入这里。",
+          "details": "可先看教堂在台地上的位置，再看室内壁画。若两个场馆都开放，可与对面圣像馆内可移动的圣像比较。",
+          "visit": "从老城上门走向克利门特大学街。教堂与圣像馆的开放安排应分开确认。",
+          "photo": "请从允许通行的入口方向拍建筑。室内能否拍照，请在入口询问。",
+          "q": "想看中世纪壁画，应去哪一站？",
+          "a": "壁画在圣母佩里夫莱普托斯教堂里。可移动的圣像在对面的独立圣像馆。",
+          "manager": "德巴尔—基切沃教区是马其顿东正教会在当地的礼拜及教堂参访咨询机构。开放与拍摄安排请同时向现场人员确认。"
+        }
+      },
+      "photos": [],
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    },
+    {
+      "slug": "st-clement-square",
+      "category": "civic",
+      "map": "St Clement of Ohrid Square Ohrid North Macedonia",
+      "source": "https://www.smartohrid.mk/en/place/plostad-sv-kliment",
+      "publisher": "Smart Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "St. Clement of Ohrid Square",
+          "intro": "Start your old-town walk where the shopping street meets the lake.",
+          "history": "The central square commemorates Ohrid’s patron, St. Clement. It links the bazaar, old-town lanes and quay.",
+          "details": "Locate the monument and compare the directions of the quay and pedestrian street before setting off.",
+          "visit": "From Kaneo, follow the lower old-town lanes toward the harbour. Cross the square for the bazaar.",
+          "photo": "Frame the monument against the buildings from the edge of the square; leave pedestrian routes clear.",
+          "q": "Is this the square by the harbour?",
+          "a": "Yes. It is the central square linking the waterfront and the shopping street.",
+          "manager": "The Municipality of Ohrid is the municipal contact for public-space access and local conditions."
+        },
+        "mk": {
+          "title": "Плоштад Свети Климент Охридски",
+          "intro": "Започнете ја прошетката каде што чаршијата се среќава со езерото.",
+          "history": "Централниот плоштад го чествува заштитникот на Охрид. Ја поврзува чаршијата со старите улички и кејот.",
+          "details": "Најдете го споменикот и погледнете каде водат кејот и пешачката улица.",
+          "visit": "Од Канео одете по долните староградски улици кон пристаништето. За чаршијата поминете низ плоштадот.",
+          "photo": "Сликајте го споменикот од работ на плоштадот, оставајќи слободен премин.",
+          "q": "Дали е ова плоштадот до пристаништето?",
+          "a": "Да. Централниот плоштад ги поврзува кејот и трговската улица.",
+          "manager": "Општина Охрид е општински контакт за пристапот до јавниот простор и за локалните услови."
+        },
+        "zh": {
+          "title": "奥赫里德圣克利门特广场",
+          "intro": "从商业街与湖岸相接的地方开始老城步行。",
+          "history": "中心广场纪念奥赫里德的主保圣人克利门特，连接集市、老城巷道与湖滨步道。",
+          "details": "找到纪念像，先分清湖岸和步行商业街各自的方向。",
+          "visit": "从卡内奥取老城低处的街巷走向港口，穿过广场即可前往集市。",
+          "photo": "从广场边缘把纪念像和街景一起拍入，给行人留出通道。",
+          "q": "这是港口旁的广场吗？",
+          "a": "是。它连接湖滨和商业街。",
+          "manager": "奥赫里德市政府是公共空间通行及现场情况的市政咨询机构。"
+        }
+      },
+      "authorityUrl": "https://ohrid.gov.mk/",
+      "authorityName": "Municipality of Ohrid"
+    },
+    {
+      "slug": "lower-gate",
+      "category": "archaeology",
+      "map": "Lower Gate Dolna Porta Tsar Samoil Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Lower Gate in Ohrid",
+          "intro": "Enter the lower old town from the quayside on Tsar Samoil Street.",
+          "history": "Lower Gate marks a historic approach to the walled town. The street through it remained an important route into the city.",
+          "details": "Read surviving fabric in relation to the narrow street; the useful feature here is the approach and street alignment.",
+          "visit": "From the central square, walk toward Tsar Samoil Street. Continue to the Robev House and Saint Sophia.",
+          "photo": "Stand outside the passage for a view along the street and avoid stopping in traffic.",
+          "q": "Is this the same gate as Upper Gate?",
+          "a": "No. Lower Gate is on the harbour side; Upper Gate is higher in the old town.",
+          "manager": "The NI Institute and Museum of Ohrid is the regional heritage contact. Ask the Municipality of Ohrid about public access. The available sources do not identify the site’s day-to-day custodian."
+        },
+        "mk": {
+          "title": "Долна порта во Охрид",
+          "intro": "Влезете во долниот стар град од кејот по улица Цар Самоил.",
+          "history": "Долна порта бележи историски приод кон утврдениот град. Улицата низ неа останала важна градска врска.",
+          "details": "Погледнете ги остатоците во однос на тесната улица и нејзиниот правец.",
+          "visit": "Од централниот плоштад одете кон Цар Самоил. Продолжете кон Куќата на Робевци и Света Софија.",
+          "photo": "Сликајте надвор од преминот за да се види улицата. Не застанувајте на коловозот.",
+          "q": "Дали е истата порта како Горна порта?",
+          "a": "Не. Долна порта е од страната на пристаништето, а Горна порта е повисоко.",
+          "manager": "НУ Завод и Музеј – Охрид е регионален контакт за наследството. За јавен пристап прашајте ја Општина Охрид. Секојдневниот старател не е наведен во изворите."
+        },
+        "zh": {
+          "title": "奥赫里德老城下门",
+          "intro": "从湖滨沿沙皇萨缪尔街进入老城低处。",
+          "history": "下门标示着古代城墙内外的主要通道之一。穿门而过的街道后来仍是重要进城路。",
+          "details": "把现存建筑痕迹与窄巷的走向放在一起观察，重点是入口和街道的关系。",
+          "visit": "从中心广场走向沙皇萨缪尔街，之后可继续去罗贝夫家族故居和圣索菲亚教堂。",
+          "photo": "在通道外取景，沿街道方向拍摄，避开车辆。",
+          "q": "下门和上门是同一座吗？",
+          "a": "不是。下门在港口方向，上门位于老城高处。",
+          "manager": "奥赫里德文物保护研究所及博物馆负责区域文物保护咨询。公共通行可询问奥赫里德市政府，现有资料未明确此遗迹的日常管理方。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "st-nicholas-bolnichki",
+      "category": "churches",
+      "map": "Saint Nicholas Bolnicki Church Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Saint Nicholas Bolnički",
+          "intro": "Look for the distinctive double bell feature beside the lower old-town lanes.",
+          "history": "Visit Ohrid groups the Bolnički churches among monuments of the local fresco and icon tradition.",
+          "details": "Identify the double bell feature before comparing this church with its Marian neighbour; the two dedications are separate.",
+          "visit": "Approach from Lower Gate toward Tsar Samoil Street. Check at the site before counting on an interior visit.",
+          "photo": "Frame the bell feature and roof together from the lane, without aiming through closed doors.",
+          "q": "Which Bolnički church has the double bell feature?",
+          "a": "Look for it at Saint Nicholas, not at the neighbouring church of the Mother of God.",
+          "manager": "The Diocese of Debar and Kičevo is the local Macedonian Orthodox point of contact for worship and church visits. Confirm opening and photography with the church attendant."
+        },
+        "mk": {
+          "title": "Свети Никола Болнички",
+          "intro": "Побарајте ја препознатливата двојна камбанарија во долниот стар град.",
+          "history": "Visit Ohrid ги вбројува болничките цркви меѓу спомениците на локалното фрескосликарство и иконопис.",
+          "details": "Препознајте ја двојната камбанарија и споредете ја црквата со соседната, посветена на Богородица.",
+          "visit": "Пријдете од Долна порта кон улица Цар Самоил. Проверете на лице место дали има влез.",
+          "photo": "Од улицата сликајте ги камбанаријата и покривот. Не фотографирајте низ затворени врати.",
+          "q": "Која болничка црква има двојна камбанарија?",
+          "a": "Побарајте ја кај Свети Никола, покрај посебната црква Света Богородица.",
+          "manager": "Дебарско-кичевската епархија е локалниот контакт на МПЦ за богослужба и црковна посета. За пристап и фотографирање прашајте и на влезот."
+        },
+        "zh": {
+          "title": "奥赫里德圣尼古拉博尔尼奇基教堂",
+          "intro": "在老城低处寻找这座以双钟构件闻名的教堂。",
+          "history": "奥赫里德旅游资料将博尔尼奇基两座教堂列为本地壁画与圣像传统的代表遗存。",
+          "details": "先认清双钟构件，再与旁边供奉圣母的教堂比较，两者各有不同奉献对象。",
+          "visit": "从下门向沙皇萨缪尔街步行，能否入内请看现场安排。",
+          "photo": "可从巷中把双钟构件与屋顶一起拍摄，不向关闭的门内取景。",
+          "q": "哪座博尔尼奇基教堂有双钟构件？",
+          "a": "请找圣尼古拉教堂，旁边供奉圣母的是另一座。",
+          "manager": "德巴尔—基切沃教区是马其顿东正教会在当地的礼拜及教堂参访咨询机构。开放与拍摄安排请同时向现场人员确认。"
+        }
+      },
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    },
+    {
+      "slug": "mother-god-bolnicka",
+      "category": "churches",
+      "map": "Holy Mother of God Bolnicka Church Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Holy Mother of God Bolnička",
+          "intro": "A distinct Marian church on the lower old-town route.",
+          "history": "The church belongs to Ohrid’s historic Bolnički group. Local tourism material relates the group’s icons and frescoes to Ohrid’s painting school.",
+          "details": "Compare the scale and entrance with Saint Nicholas across the immediate area. Treat interior images as a separate visit if open.",
+          "visit": "Walk from the harbour through Lower Gate; use the full Marian dedication in Maps. Continue on foot to Saint Sophia.",
+          "photo": "Show the small church in its narrow street setting instead of using an image of its neighbour.",
+          "q": "Is Bolnička the same church as Peribleptos?",
+          "a": "No. Bolnička is down by the old entrance; Peribleptos is in the upper old town.",
+          "manager": "The Diocese of Debar and Kičevo is the local Macedonian Orthodox point of contact for worship and church visits. Confirm opening and photography with the church attendant."
+        },
+        "mk": {
+          "title": "Света Богородица Болничка",
+          "intro": "Посебна богородична црква во долниот дел на стариот град.",
+          "history": "Храмот ѝ припаѓа на охридската група болнички цркви. Туристичкиот извор ги поврзува нивните икони и фрески со охридската сликарска школа.",
+          "details": "Споредете ги големината и влезот со блискиот Свети Никола. Внатрешноста разгледајте ја посебно ако е отворена.",
+          "visit": "Од пристаништето поминете низ Долна порта и побарајте го целото име на храмот. Продолжете пеш до Света Софија.",
+          "photo": "Сликајте ја малата црква во тесната улица и внимавајте да ја разликувате од соседната.",
+          "q": "Дали Болничка и Перивлепта се иста црква?",
+          "a": "Не. Болничка е кај долниот влез, а Перивлепта е во горниот стар град.",
+          "manager": "Дебарско-кичевската епархија е локалниот контакт на МПЦ за богослужба и црковна посета. За пристап и фотографирање прашајте и на влезот."
+        },
+        "zh": {
+          "title": "奥赫里德圣母博尔尼奇卡教堂",
+          "intro": "老城下部一座独立供奉圣母的小教堂。",
+          "history": "它属于奥赫里德历史上的博尔尼奇基教堂群。当地旅游资料把这些教堂的圣像与壁画同奥赫里德画派联系起来。",
+          "details": "把入口和建筑尺度与邻近圣尼古拉教堂比较。若开放，可另行入内观看。",
+          "visit": "从港口经下门进入老城，用全称搜索这座圣母教堂，再步行前往圣索菲亚。",
+          "photo": "可拍摄小教堂与窄巷的关系，留意别把邻近教堂拍成它。",
+          "q": "这里就是圣母佩里夫莱普托斯教堂吗？",
+          "a": "不是。博尔尼奇卡在老城低处，佩里夫莱普托斯在老城高处。",
+          "manager": "德巴尔—基切沃教区是马其顿东正教会在当地的礼拜及教堂参访咨询机构。开放与拍摄安排请同时向现场人员确认。"
+        }
+      },
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    },
+    {
+      "slug": "ali-pasha-mosque",
+      "category": "religious",
+      "map": "Ali Pasha Mosque Old Bazaar Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Ali Pasha Mosque in Ohrid",
+          "intro": "Find the dome above the shops of Ohrid’s old bazaar.",
+          "history": "Visit Ohrid dates the original construction to 1573 and links the present name to Ali Pasha’s nineteenth-century alterations.",
+          "details": "Look up along the shopping street to see how the dome changes the skyline; later works are part of the building’s history.",
+          "visit": "From the central square walk up the bazaar. Confirm visitor access locally and keep prayer-time circulation clear.",
+          "photo": "Take streetscape photographs from public space and ask before photographing anyone at worship.",
+          "q": "Can I rely on a historic-monument opening schedule?",
+          "a": "Check with the mosque locally. Access follows worship and site arrangements.",
+          "manager": "The Islamic Religious Community lists an Ohrid muftiate. Ask the local muftiate and site attendants about visiting around worship. The listing does not establish property ownership."
+        },
+        "mk": {
+          "title": "Али-пашина џамија во Охрид",
+          "intro": "Куполата се гледа над дуќаните во охридската чаршија.",
+          "history": "Visit Ohrid ја датира првичната градба во 1573 година, а денешното име го поврзува со зафатите на Али-паша во XIX век.",
+          "details": "Погледнете како куполата се истакнува над трговската улица. Подоцнежните зафати се дел од историјата на градбата.",
+          "visit": "Од централниот плоштад одете нагоре низ чаршијата. За посета прашајте таму и оставете слободен премин за време на молитва.",
+          "photo": "Фотографирајте од јавниот простор. Побарајте дозвола пред да сликате верници.",
+          "q": "Може ли да се потпрам на музејско работно време?",
+          "a": "Прашајте во џамијата. Пристапот зависи од молитвите и локалните правила.",
+          "manager": "Исламската верска заедница наведува охридско муфтиство. За посета околу молитвите прашајте таму и кај домаќините. Списокот не утврдува сопственост."
+        },
+        "zh": {
+          "title": "奥赫里德阿里帕夏清真寺",
+          "intro": "在老集市店铺的屋顶上方寻找清真寺圆顶。",
+          "history": "据当地旅游资料，初建于 1573 年，现名与阿里帕夏在十九世纪主持的改建有关。",
+          "details": "沿商业街抬头观察圆顶如何越过店铺屋顶，后续改建也是这座建筑历史的一部分。",
+          "visit": "从中心广场沿集市步行向上。入内请现场询问，礼拜时间留出通行空间。",
+          "photo": "从公共区域拍街景；拍摄礼拜者前请征得同意。",
+          "q": "能按普通博物馆的时间参观吗？",
+          "a": "请向清真寺现场确认，参观要服从礼拜及现场安排。",
+          "manager": "北马其顿伊斯兰宗教共同体设有奥赫里德穆夫提办公室。参观安排请咨询该办公室和现场人员。该名录不说明产权。"
+        }
+      },
+      "authorityUrl": "https://bfi.mk/muftinite/",
+      "authorityName": "Islamic Religious Community of North Macedonia"
+    },
+    {
+      "slug": "halveti-tekke",
+      "category": "religious",
+      "map": "Halveti Tekke Zeynel Abidin Pasha Mosque Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Halveti Tekke in Ohrid",
+          "intro": "A Sufi religious complex on the old bazaar route.",
+          "history": "Local tourism information associates the Halveti dervish shrine and its mosque with the late sixteenth century.",
+          "details": "Read the buildings as parts of a religious complex. Begin at the street frontage rather than assuming every courtyard is open.",
+          "visit": "Use the Halveti Tekke search in the bazaar area after the Ali Pasha stop. Ask before entering the complex.",
+          "photo": "An exterior frame can show the relationship between the entrance and the bazaar; seek consent for interior shots.",
+          "q": "Is it another name for Ali Pasha Mosque?",
+          "a": "No. Search for Halveti Tekke as a separate complex.",
+          "manager": "The Islamic Religious Community lists an Ohrid muftiate. Ask the local muftiate and site attendants about visiting around worship. The listing does not establish property ownership."
+        },
+        "mk": {
+          "title": "Халветиско теќе во Охрид",
+          "intro": "Суфиски верски комплекс на патот низ старата чаршија.",
+          "history": "Локалниот туристички извор ги поврзува халветиското светилиште и џамијата со крајот на XVI век.",
+          "details": "Разгледајте ги градбите како делови на еден верски комплекс. Почнете од уличната страна.",
+          "visit": "По Али-пашината џамија побарајте го Халветиското теќе во чаршијата. Прашајте пред да влезете.",
+          "photo": "Од улица покажете го односот меѓу влезот и чаршијата. За внатре побарајте дозвола.",
+          "q": "Дали е друго име за Али-пашината џамија?",
+          "a": "Не. Халветиското теќе е посебен комплекс.",
+          "manager": "Исламската верска заедница наведува охридско муфтиство. За посета околу молитвите прашајте таму и кај домаќините. Списокот не утврдува сопственост."
+        },
+        "zh": {
+          "title": "奥赫里德哈尔韦蒂苏菲会所",
+          "intro": "老集市路线上的一处苏菲宗教建筑群。",
+          "history": "当地旅游资料把哈尔韦蒂修行场所及其清真寺与十六世纪末相联系。",
+          "details": "先从街上了解各建筑之间的关系，院落是否开放请到现场确认。",
+          "visit": "参观阿里帕夏清真寺后，在集市一带搜索哈尔韦蒂会所。进入前请先询问。",
+          "photo": "外景可表现入口与商业街的关系，室内拍摄需得到允许。",
+          "q": "它是阿里帕夏清真寺的别称吗？",
+          "a": "不是。哈尔韦蒂会所是一处独立建筑群。",
+          "manager": "北马其顿伊斯兰宗教共同体设有奥赫里德穆夫提办公室。参观安排请咨询该办公室和现场人员。该名录不说明产权。"
+        }
+      },
+      "authorityUrl": "https://bfi.mk/muftinite/",
+      "authorityName": "Islamic Religious Community of North Macedonia"
+    },
+    {
+      "slug": "sinan-celebi-tomb",
+      "category": "religious",
+      "map": "Sinan Celebi Turbe Plaoshnik Ohrid North Macedonia",
+      "source": "https://visitohrid.com.mk/cultural-attractions/",
+      "publisher": "Visit Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Sinan Çelebi Türbe",
+          "intro": "A distinct Ottoman funerary monument beside the Christian landmarks of Plaošnik.",
+          "history": "Visit Ohrid identifies the türbe as the burial place of Sinan Çelebi in 1493.",
+          "details": "Read the modest burial structure in contrast to the larger church nearby; the separate monument adds an Ottoman layer to the ridge.",
+          "visit": "Reach Plaošnik on foot and use the türbe’s own search. Verify the permitted approach on site and plan for an exterior view.",
+          "photo": "Frame the monument from a permitted path. Do not enter or pose on the burial site.",
+          "q": "Is the türbe inside the church?",
+          "a": "It is a separate tomb beside the church precinct.",
+          "manager": "The NI Institute and Museum of Ohrid is the regional heritage contact. Ask the Municipality of Ohrid about public access. The available sources do not identify the site’s day-to-day custodian."
+        },
+        "mk": {
+          "title": "Турбе на Синан Челеби",
+          "intro": "Посебен османлиски погребен споменик покрај христијанските обележја на Плаошник.",
+          "history": "Visit Ohrid го наведува турбето како гробно место на Синан Челеби од 1493 година.",
+          "details": "Споредете ја скромната градба со поголемата црква. Таа покажува друг историски слој на ридот.",
+          "visit": "До Плаошник одете пеш и пребарајте го турбето по име. Проверете го дозволениот приод и планирајте надворешен поглед.",
+          "photo": "Сликајте од дозволена патека. Не влегувајте во гробното место.",
+          "q": "Дали турбето е во црквата?",
+          "a": "Тоа е посебна гробница покрај црковниот простор.",
+          "manager": "НУ Завод и Музеј – Охрид е регионален контакт за наследството. За јавен пристап прашајте ја Општина Охрид. Секојдневниот старател не е наведен во изворите."
+        },
+        "zh": {
+          "title": "锡南切莱比陵墓",
+          "intro": "普拉奥什尼克基督教建筑旁一座独立的奥斯曼墓葬。",
+          "history": "据奥赫里德旅游资料，锡南切莱比于 1493 年葬在这里。",
+          "details": "把独立的小型陵墓与附近较大的教堂对照观察，可理解山脊上不同年代的遗存。",
+          "visit": "步行到普拉奥什尼克后按陵墓全名定位，确认现场允许通行的范围，以外观参观为主。",
+          "photo": "从开放步道拍摄，不踏入或攀靠墓葬。",
+          "q": "陵墓在教堂里面吗？",
+          "a": "不在。它是教堂区域旁的独立墓葬。",
+          "manager": "奥赫里德文物保护研究所及博物馆负责区域文物保护咨询。公共通行可询问奥赫里德市政府，现有资料未明确此遗迹的日常管理方。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "hristo-uzunov-house",
+      "category": "museums",
+      "map": "Memorial House of Hristo Uzunov 45 Tsar Samoil Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/memorial-house-of-hristo-uzunov/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Hristo Uzunov Memorial House",
+          "intro": "Visit the old-town house where the revolutionary Hristo Uzunov was born.",
+          "history": "The nineteenth-century house served as a meeting place around the Ilinden period. The institute documents its facsimile reconstruction in 1977–78.",
+          "details": "Find the wooden loggias and the traditional passage; they explain why the house matters architecturally as well as biographically.",
+          "visit": "Look for number 45 on Tsar Samoil Street. Check museum notices for access to its exhibition.",
+          "photo": "Shoot along the lane to show the projecting façade and passage without blocking the street.",
+          "q": "Is the building entirely original?",
+          "a": "The institute records substantial reconstruction after the house deteriorated.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Спомен-куќа на Христо Узунов",
+          "intro": "Посетете ја староградската куќа во која е роден револуционерот Христо Узунов.",
+          "history": "Куќата од XIX век била собирно место околу Илинденскиот период. Заводот документира факсимилна реконструкција во 1977–78.",
+          "details": "Погледнете ги дрвените лоѓии и традиционалниот премин за да ја разберете и архитектонската вредност.",
+          "visit": "Побарајте ја улица Цар Самоил бр. 45. За поставката проверете ги известувањата на музејот.",
+          "photo": "Сликајте долж улицата за да се видат испакнатата фасада и преминот, без да го блокирате.",
+          "q": "Дали целата градба е оригинална?",
+          "a": "Заводот бележи значителна реконструкција по пропаѓање на куќата.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "赫里斯托·乌祖诺夫纪念馆",
+          "intro": "参观革命者赫里斯托·乌祖诺夫出生的老城住宅。",
+          "history": "十九世纪的住宅在伊林登时期前后曾作集会场所。博物馆记录了 1977 至 1978 年的仿原样重建。",
+          "details": "留意木制凉廊和传统通道，理解此处除了人物生平还有民居建筑价值。",
+          "visit": "到沙皇萨缪尔街 45 号找入口，展览开放情况请查博物馆。",
+          "photo": "沿巷道方向拍出挑出的立面及下方通道，勿挡路。",
+          "q": "建筑都是原件吗？",
+          "a": "博物馆记录了房屋损坏后的大规模重建。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "grigor-prlichev-house",
+      "category": "museums",
+      "map": "Memorial House of Grigor Prlichev 66 Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/memorial-house-of-grigor-prlichev/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Grigor Prlichev Memorial House",
+          "intro": "A literary stop devoted to Ohrid’s nineteenth-century poet.",
+          "history": "Prlichev’s life and writing are the focus of this memorial branch. It provides a different window on the town from the archaeological collections.",
+          "details": "Treat the domestic setting and literary interpretation together; check which material is on view when you visit.",
+          "visit": "Use Grigor Prlichev Street 66 rather than the museum’s administrative address. Allow for uphill stone streets.",
+          "photo": "Photograph the street entrance; ask the museum about images of exhibits.",
+          "q": "Should I go to Robev House for this museum?",
+          "a": "No. The poet has a separate memorial house on Grigor Prlichev Street.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Спомен-куќа на Григор Прличев",
+          "intro": "Книжевна станица посветена на охридскиот поет од XIX век.",
+          "history": "Животот и творештвото на Прличев се во средиштето на спомен-куќата. Таа нуди поинаков поглед на градот од археолошките збирки.",
+          "details": "Поврзете го домашниот простор со книжевното толкување и проверете што е изложено.",
+          "visit": "Одете на улица Григор Прличев бр. 66, а не во управата. Дел од улиците се угорни и камени.",
+          "photo": "Сликајте го уличниот влез. За експонатите прашајте во музејот.",
+          "q": "Дали треба да одам во Куќата на Робевци?",
+          "a": "Не. Поетот има посебна спомен-куќа на улицата со неговото име.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "格里戈尔·普尔利切夫纪念馆",
+          "intro": "以奥赫里德十九世纪诗人为主题的文学参访点。",
+          "history": "纪念馆围绕普尔利切夫的人生和写作，提供不同于考古馆藏的城市视角。",
+          "details": "把原居所的空间和文学展示结合着看，并确认当天陈列什么。",
+          "visit": "请到格里戈尔·普尔利切夫街 66 号，别前往博物馆行政办公室。沿途有石铺坡路。",
+          "photo": "可拍街道入口。拍展品请问工作人员。",
+          "q": "是不是去罗贝夫家族故居参观？",
+          "a": "不是。诗人的纪念馆有自己独立的地址。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "lapidarium-ohrid",
+      "category": "museums",
+      "map": "Museum and Cultural Center Lapidarium Tsar Samoil 62 Ohrid North Macedonia",
+      "source": "https://muzejohrid.mk/museum-and-cultural-center-lapidarium/",
+      "publisher": "NI Institute and Museum of Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Ohrid Lapidarium Museum and Cultural Centre",
+          "intro": "See ancient inscriptions and architectural fragments alongside the Robev museum complex.",
+          "history": "The Ohrid institute created the Lapidarium as a venue for stone monuments, museum publications and cultural programmes.",
+          "details": "Look for original stone and marble fragments from antiquity and the early Christian period built into the display. Read inscriptions and architectural pieces as different kinds of evidence.",
+          "visit": "Use Tsar Samoil Street 62 and look for the Lapidarium within the museum grounds. Confirm exhibit access separately, especially during events.",
+          "photo": "Photograph one stone fragment at an angle that reveals carving; follow the institute’s rules.",
+          "q": "Why does it share the Robev House address?",
+          "a": "The institute presents the Lapidarium as a distinct exhibition and cultural venue in the same museum complex.",
+          "manager": "The NI Institute and Museum of Ohrid lists this venue. Check its notices for exhibition or archaeological access."
+        },
+        "mk": {
+          "title": "Лапидариум во Охрид",
+          "intro": "Разгледајте стари натписи и архитектонски фрагменти во музејскиот комплекс на Робевци.",
+          "history": "Заводот го оформил Лапидариумот за камени споменици, музејски изданија и културни програми.",
+          "details": "Побарајте ги оригиналните камени и мермерни парчиња од антиката и раното христијанство. Натписите и градбените делови даваат различни податоци.",
+          "visit": "Одете на улица Цар Самоил бр. 62 и побарајте го Лапидариумот во комплексот. Посебно проверете го пристапот за време на настани.",
+          "photo": "Сликајте еден фрагмент под агол што ја покажува резбата, според правилата на музејот.",
+          "q": "Зошто ја дели адресата со Куќата на Робевци?",
+          "a": "Заводот го претставува како посебен изложбен и културен простор во истиот комплекс.",
+          "manager": "НУ Завод и Музеј – Охрид го наведува местото. Проверете ги неговите известувања за изложбата или археолошкиот пристап."
+        },
+        "zh": {
+          "title": "奥赫里德石刻博物馆与文化中心",
+          "intro": "在罗贝夫博物馆建筑群中，观察古代铭文与建筑石件。",
+          "history": "奥赫里德文物机构设立此处，用于陈列石刻、介绍出版物及举办文化活动。",
+          "details": "留意陈列中来自古代和早期基督教时期的石材及大理石原件。铭文和建筑残件提供不同类型的历史信息。",
+          "visit": "到沙皇萨缪尔街 62 号，在馆区寻找石刻展。活动期间请单独确认参观安排。",
+          "photo": "选择能表现雕刻深浅的角度拍单件石刻，并遵守馆规。",
+          "q": "为何与罗贝夫故居同址？",
+          "a": "它们在同一馆区，研究所将石刻馆列作独立展览和文化场所。",
+          "manager": "该地点列于奥赫里德文物保护研究所及博物馆的参观点名录。请查机构公告以确认展览或遗址的开放情况。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "st-naum-monastery",
+      "category": "churches",
+      "map": "Saint Naum Monastery Ljubanista Ohrid North Macedonia",
+      "source": "https://galicica.org.mk/en/attractions/tourist-attractions/tourist-complex-sv-naum/",
+      "publisher": "Galičica National Park",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Saint Naum Monastery",
+          "intro": "Visit a pilgrimage site at the southern end of the lake.",
+          "history": "Saint Naum is associated with the medieval religious and literary tradition of the region. The complex grew around his burial place.",
+          "details": "Give the church courtyard and lakeside setting separate time. Visitors interested in natural history can continue to the separately identifiable springs.",
+          "visit": "Plan an outing south from Ohrid via the lakeshore road. Confirm your return independently if coming by seasonal boat.",
+          "photo": "Use a permitted courtyard or lakeshore vantage. Check the monastery’s rules before photographing inside.",
+          "q": "Does park information govern church access?",
+          "a": "Use the park for the wider complex and ask the monastery about worship spaces.",
+          "manager": "Ask the monastery or the Diocese of Debar and Kičevo about church access. Galičica National Park covers conservation and visitor information for the surrounding protected area."
+        },
+        "mk": {
+          "title": "Манастир Свети Наум",
+          "intro": "Посетете го поклоничкото место на јужниот крај на езерото.",
+          "history": "Свети Наум е поврзан со средновековното духовно и книжевно наследство. Комплексот се развил околу неговото гробно место.",
+          "details": "Одвојте време за црковниот двор и брегот. За природата продолжете кон посебните извори.",
+          "visit": "Планирајте излет јужно од Охрид по крајезерскиот пат. Ако одите со сезонски брод, посебно проверете го враќањето.",
+          "photo": "Сликајте од дозволено место во дворот или на брегот. За внатре прашајте во манастирот.",
+          "q": "Дали парковските информации го одредуваат влезот во црквата?",
+          "a": "За комплексот користете го паркот, а за храмот прашајте во манастирот.",
+          "manager": "За храмот прашајте во манастирот или во Дебарско-кичевската епархија. Националниот парк Галичица е контакт за околното заштитено подрачје."
+        },
+        "zh": {
+          "title": "圣瑙姆修道院",
+          "intro": "到湖的南端参访这处朝圣地。",
+          "history": "圣瑙姆与本地区的中世纪宗教、文学传统有关。修道院建筑群围绕他的安葬地发展。",
+          "details": "给教堂院落和湖岸分别留些时间，对自然地理感兴趣可另走到泉区。",
+          "visit": "从奥赫里德沿湖岸公路南行。若搭乘季节性游船，应单独确认返程安排。",
+          "photo": "在院内或湖岸允许停留的位置取景。拍摄室内前请先询问。",
+          "q": "公园通知能代表教堂开放安排吗？",
+          "a": "公园提供外围区域信息；礼拜空间请向修道院确认。",
+          "manager": "教堂开放请问修道院或德巴尔—基切沃教区。周围保护区的保育及访问信息由加利奇察国家公园提供。"
+        }
+      },
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    },
+    {
+      "slug": "st-naum-springs",
+      "category": "nature",
+      "map": "Saint Naum Springs Black Drin Galicica Ljubanista North Macedonia",
+      "source": "https://galicica.org.mk/en/information/",
+      "publisher": "Galičica National Park",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Saint Naum Springs",
+          "intro": "Watch karst spring water reach Lake Ohrid beside the monastery complex.",
+          "history": "The park describes a subsurface connection through the limestone between the Prespa and Ohrid basins. The spring group has both underwater and shoreline outlets.",
+          "details": "Watch the transition between the sheltered spring pool and the lake, paying attention to water clarity and reflections without disturbing the shore.",
+          "visit": "From the Saint Naum complex look for the springs separately from the church entrance. Check current access before assuming a boat ride is available.",
+          "photo": "Photograph reflections from an accessible bank or designated path. Keep equipment out of the water.",
+          "q": "Are the springs the same visit as the church?",
+          "a": "They are a separate natural feature within the wider Saint Naum area.",
+          "manager": "Galičica National Park is responsible for the protected area. Check its notices for the specific route, restrictions and visitor access."
+        },
+        "mk": {
+          "title": "Извори кај Свети Наум",
+          "intro": "Погледнете како карстовата вода стигнува во Охридското Езеро покрај манастирскиот комплекс.",
+          "history": "Паркот опишува подземна врска низ варовникот меѓу Преспа и Охрид. Изворите се подводни и крајбрежни.",
+          "details": "Набљудувајте го преминот меѓу мирниот изворски базен и езерото, без да го нарушувате брегот.",
+          "visit": "Од комплексот побарајте ги изворите одделно од црковниот влез. Проверете дали во моментот има пристап и чамци.",
+          "photo": "Сликајте ги одразите од дозволен брег или патека. Држете ја опремата надвор од водата.",
+          "q": "Дали изворите и црквата се истата станица?",
+          "a": "Изворите се посебна природна цел во пошироката област Свети Наум.",
+          "manager": "Националниот парк Галичица управува со заштитеното подрачје. Проверете ги неговите известувања за рутата, ограничувањата и пристапот."
+        },
+        "zh": {
+          "title": "圣瑙姆岩溶泉",
+          "intro": "在修道院建筑群旁观察岩溶泉水汇入奥赫里德湖。",
+          "history": "公园资料介绍了普雷斯帕与奥赫里德两个湖盆间穿过石灰岩的地下水联系。这里既有水下泉口也有岸边泉口。",
+          "details": "在岸边观察平静的泉池与开阔湖面如何过渡，留意清澈水面和倒影，勿扰动岸线。",
+          "visit": "从圣瑙姆景区单独寻找泉区入口。能否通行、是否有船，请现场确认。",
+          "photo": "在可达岸边或指定路径拍倒影，设备不要伸入水中。",
+          "q": "泉区和教堂是同一个参观点吗？",
+          "a": "泉区是在圣瑙姆景区范围内独立的自然地点。",
+          "manager": "加利奇察国家公园负责保护区管理。具体路线、限制和通行安排请查公园公告。"
+        }
+      },
+      "authorityUrl": "https://galicica.org.mk/en/",
+      "authorityName": "Galičica National Park"
+    },
+    {
+      "slug": "magaro-peak",
+      "category": "nature",
+      "map": "Magaro Peak Mount Galicica North Macedonia",
+      "source": "https://galicica.org.mk/en/atrakcii_category/tourist-attractions/",
+      "publisher": "Galičica National Park",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Magaro Peak in Galičica",
+          "intro": "Plan a mountain hike to a 2,254-metre summit between the lake basins.",
+          "history": "The park identifies Magaro as a prominent summit on the limestone massif separating Ohrid and Prespa.",
+          "details": "The attraction is the change in terrain and basin views from higher ground. Visibility and wind may differ sharply from Kaneo.",
+          "visit": "Use the official route and verify road and trail conditions before leaving Ohrid. Carry a map and postpone in poor visibility.",
+          "photo": "Photograph the ridgeline from firm ground with enough room for hikers; avoid steps off exposed trails for the frame.",
+          "q": "Can I walk here directly from Kaneo on a city visit?",
+          "a": "Treat Magaro as a separate hike with a confirmed trailhead and return plan.",
+          "manager": "Galičica National Park is responsible for the protected area. Check its notices for the specific route, restrictions and visitor access."
+        },
+        "mk": {
+          "title": "Врв Магаро на Галичица",
+          "intro": "Планирајте планинарење до врвот висок 2.254 метри меѓу езерските котлини.",
+          "history": "Паркот го наведува Магаро како истакнат врв на варовничкиот масив меѓу Охрид и Преспа.",
+          "details": "Следете ги промените на теренот и погледите од височина. Видливоста и ветерот се разликуваат од Канео.",
+          "visit": "Користете ја официјалната рута и пред тргнување проверете ги патот и патеката. Носете карта и одложете при лоша видливост.",
+          "photo": "Сликајте го гребенот од стабилен терен со простор за минување. Не скршнувајте од изложената патека.",
+          "q": "Може ли да се оди директно пеш од Канео?",
+          "a": "Планирајте одделно планинарење, со потврден почеток и враќање.",
+          "manager": "Националниот парк Галичица управува со заштитеното подрачје. Проверете ги неговите известувања за рутата, ограничувањата и пристапот."
+        },
+        "zh": {
+          "title": "加利奇察马加罗峰",
+          "intro": "计划一次登上两湖之间海拔 2254 米山峰的徒步。",
+          "history": "公园将马加罗列为分隔奥赫里德与普雷斯帕的石灰岩山地主要高峰之一。",
+          "details": "沿途观察地形变化和高处的湖盆视野。能见度和风况可能与卡内奥湖岸很不同。",
+          "visit": "出发前以公园路线为准，确认道路及步道状态。带地图，低能见度时改期。",
+          "photo": "在稳固地面拍山脊，给徒步者留出空间，勿为拍摄离开暴露路段。",
+          "q": "能把它当成从卡内奥走过去的城市步行点吗？",
+          "a": "请单独安排山地徒步，确认起点和返程。",
+          "manager": "加利奇察国家公园负责保护区管理。具体路线、限制和通行安排请查公园公告。"
+        }
+      },
+      "authorityUrl": "https://galicica.org.mk/en/",
+      "authorityName": "Galičica National Park"
+    },
+    {
+      "slug": "golem-grad-island",
+      "category": "nature",
+      "map": "Golem Grad Island Lake Prespa North Macedonia",
+      "source": "https://galicica.org.mk/en/atrakcii_category/tourist-attractions/",
+      "publisher": "Galičica National Park",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Golem Grad Island in Lake Prespa",
+          "intro": "A protected island outing on the Prespa side of Galičica.",
+          "history": "The national park includes the island, whose archaeological remains record settlement within the lake landscape.",
+          "details": "The island’s separation from shore is part of its geography and conservation. If visiting is permitted, use only the route approved by park staff.",
+          "visit": "Arrange a separate Prespa-side outing; confirm the permitted landing and authorised transport with the park before departure.",
+          "photo": "Photograph from a designated route or from the water where permitted. Keep distance from wildlife and nesting areas.",
+          "q": "Can I reach it from the Kaneo waterfront?",
+          "a": "Golem Grad is in Lake Prespa. Confirm access on that side with Galičica National Park.",
+          "manager": "Galičica National Park is responsible for the protected area. Check its notices for the specific route, restrictions and visitor access."
+        },
+        "mk": {
+          "title": "Остров Голем Град во Преспа",
+          "intro": "Посебна посета на заштитениот остров од преспанската страна на Галичица.",
+          "history": "Островот е дел од националниот парк. Археолошките остатоци сведочат за населување во езерскиот предел.",
+          "details": "Одвоеноста од брегот е важна за пределот и заштитата. Ако е дозволена посета, користете ја само одобрената рута.",
+          "visit": "Планирајте посебен излет од преспанската страна. Проверете ги пристанувањето и превозот кај паркот.",
+          "photo": "Сликајте од означена патека или од вода каде што е дозволено. Не приближувајте се до животните и гнездата.",
+          "q": "Може ли да се стигне од брегот на Канео?",
+          "a": "Голем Град е во Преспанското Езеро. Прашајте го паркот за пристап од таа страна.",
+          "manager": "Националниот парк Галичица управува со заштитеното подрачје. Проверете ги неговите известувања за рутата, ограничувањата и пристапот."
+        },
+        "zh": {
+          "title": "普雷斯帕湖大格拉德岛",
+          "intro": "在加利奇察另一侧安排一次独立的保护岛屿之行。",
+          "history": "岛屿属于国家公园，考古遗存记录了湖中岛屿曾有人类活动。",
+          "details": "与岸隔绝是岛屿地理与保护的重要特点。若准许登岛，仅沿公园指定路线前进。",
+          "visit": "单独安排普雷斯帕湖一侧的行程，出发前向公园确认合法交通与登陆地点。",
+          "photo": "从指定步道或允许的水上位置拍摄，与野生动物和巢区保持距离。",
+          "q": "能从卡内奥湖滨直接抵达吗？",
+          "a": "岛在普雷斯帕湖，请向公园确认那一侧的通行安排。",
+          "manager": "加利奇察国家公园负责保护区管理。具体路线、限制和通行安排请查公园公告。"
+        }
+      },
+      "authorityUrl": "https://galicica.org.mk/en/",
+      "authorityName": "Galičica National Park"
+    },
+    {
+      "slug": "zaum-church",
+      "category": "churches",
+      "map": "Saint Zaum Church Holy Mother of God Zahumska Trpejca Ohrid North Macedonia",
+      "source": "https://galicica.org.mk/en/information/",
+      "publisher": "Galičica National Park",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Saint Zaum Church near Trpejca",
+          "intro": "A medieval church set apart on Galičica’s Ohrid lakeshore.",
+          "history": "The park identifies Saint Bogorodica Zahumska as a cultural monument. The secluded setting is part of the church’s history and character.",
+          "details": "Notice how the building stands between wooded slope and water; aim to understand the setting even if the church is shut.",
+          "visit": "Plan from Trpejca or another confirmed departure point, with local advice on permitted access and return. Do not assume a continuous shore path.",
+          "photo": "Photograph the church and its shore from a lawful landing or permitted path.",
+          "q": "Is this the village church in central Trpejca?",
+          "a": "Use the full Zahumska or Saint Zaum name. This is a separate shore monument.",
+          "manager": "Galičica National Park is the protected-area contact. For access to the church itself ask the Diocese of Debar and Kičevo."
+        },
+        "mk": {
+          "title": "Свети Заум кај Трпејца",
+          "intro": "Средновековна црква на издвоено место на охридскиот брег на Галичица.",
+          "history": "Паркот ја наведува Света Богородица Захумска како културен споменик. Осамената местоположба е дел од нејзиниот карактер.",
+          "details": "Забележете како храмот стои меѓу шумската падина и водата. Пределот вреди да се погледне и при затворена црква.",
+          "visit": "Планирајте од Трпејца или друго потврдено поаѓалиште. Прашајте за дозволен пристап и враќање; не претпоставувајте непрекината крајбрежна патека.",
+          "photo": "Сликајте ги црквата и брегот од дозволено пристаниште или патека.",
+          "q": "Дали ова е црквата во средиштето на Трпејца?",
+          "a": "Побарајте ја како Захумска или Свети Заум. Станува збор за посебен крајбрежен споменик.",
+          "manager": "Националниот парк Галичица е контакт за заштитеното подрачје. За влез во храмот прашајте ја Дебарско-кичевската епархија."
+        },
+        "zh": {
+          "title": "特尔佩伊察附近的圣扎乌姆教堂",
+          "intro": "国家公园的奥赫里德湖岸上，这座中世纪教堂远离村中心。",
+          "history": "公园将扎胡姆斯卡圣母教堂列作文化遗迹。与外界相隔的湖滨环境是其一大特点。",
+          "details": "观察教堂如何夹在林坡与湖面之间。即使无法入内，外部地形仍值得留意。",
+          "visit": "从特尔佩伊察或其他经确认的地点出发，提前问清合法通行和返程方式。沿岸未必有连续步道。",
+          "photo": "从允许停靠或通行的位置将教堂和岸线一同拍入。",
+          "q": "它是特尔佩伊察村中心的教堂吗？",
+          "a": "请搜索扎胡姆斯卡或圣扎乌姆全名。这是湖岸上的另一处遗迹。",
+          "manager": "加利奇察国家公园是保护区咨询机构。教堂本身能否入内，请向德巴尔—基切沃教区确认。"
+        }
+      },
+      "authorityUrl": "https://galicica.org.mk/en/",
+      "authorityName": "Galičica National Park"
+    },
+    {
+      "slug": "korita-trail",
+      "category": "nature",
+      "map": "Korita Trail Galicica National Park Ohrid North Macedonia",
+      "source": "https://ohride.org/trails/",
+      "publisher": "OHRIDE",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Korita Trail in Galičica",
+          "intro": "A downhill mountain-bike route from the Baba viewpoint to Peštani.",
+          "history": "The park’s trails interpret a mountain landscape shaped by limestone and use over time. The local trail directory identifies Korita as a distinct route.",
+          "details": "OHRIDE describes a 7.8 km route over forest and meadow, descending about 870 m. This is a downhill ride, with sections rated S1/S2.",
+          "visit": "The published route starts at the viewpoint on the Baba mountain road and ends at Peštani. Arrange a return from the village and check road and trail conditions with the park.",
+          "photo": "Use open, stable ground to frame the surrounding slopes and leave the trail clear for others.",
+          "q": "Is this a route to Magaro Peak?",
+          "a": "Use the Korita route information for this outing and the peak’s own route when planning Magaro.",
+          "manager": "Galičica National Park is responsible for the protected area. Check its notices for the specific route, restrictions and visitor access."
+        },
+        "mk": {
+          "title": "Патека Корита на Галичица",
+          "intro": "Планинска велосипедска рута за спуст од видиковецот Баба до Пештани.",
+          "history": "Патеките на паркот го прикажуваат планинскиот предел обликуван од варовникот и човечката употреба. Локалниот водич ја наведува Корита како посебна рута.",
+          "details": "OHRIDE опишува рута од 7,8 км низ шума и ливади со околу 870 м спуст и делници со тежина S1/S2.",
+          "visit": "Објавената рута почнува на видиковецот на планинскиот пат кај Баба и завршува во Пештани. Договорете враќање и проверете ги условите кај паркот.",
+          "photo": "Од стабилно отворено место сликајте ги падините, оставајќи ја патеката проодна.",
+          "q": "Дали ова е патека до Магаро?",
+          "a": "За Корита користете ја нејзината рута, а за Магаро проверете ја посебната рута до врвот.",
+          "manager": "Националниот парк Галичица управува со заштитеното подрачје. Проверете ги неговите известувања за рутата, ограничувањата и пристапот."
+        },
+        "zh": {
+          "title": "加利奇察科里塔步道",
+          "intro": "从巴巴观景点下坡骑往佩什塔尼的山地自行车路线。",
+          "history": "公园步道展现了石灰岩与长期人类活动共同塑造的山地。当地线路目录单独列出科里塔。",
+          "details": "OHRIDE 的路线长 7.8 公里，经过森林与草地，累计下降约 870 米，部分路段按 S1/S2 标级。",
+          "visit": "公开线路起于巴巴山路的观景点，终点在佩什塔尼。提前安排从村里返程，并向公园确认道路和步道条件。",
+          "photo": "从开阔稳固处拍周围山坡，给其他徒步者让出道路。",
+          "q": "这条路线就是去马加罗峰的吗？",
+          "a": "科里塔和马加罗峰各有线路资料，应分别查询。",
+          "manager": "加利奇察国家公园负责保护区管理。具体路线、限制和通行安排请查公园公告。"
+        }
+      },
+      "authorityUrl": "https://galicica.org.mk/en/",
+      "authorityName": "Galičica National Park"
+    },
+    {
+      "slug": "studenchishte-marsh",
+      "category": "nature",
+      "map": "Studenchishte Marsh Studencisko Blato Ohrid North Macedonia",
+      "source": "https://www.ramsar.org/news/north-macedonia-names-its-third-wetland-international-importance",
+      "publisher": "Convention on Wetlands",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Studenchishte Marsh in Ohrid",
+          "intro": "Explore the wetland edge east of the old town on a separate lakeside walk.",
+          "history": "The Ramsar designation for Lake Ohrid recognises the value of the lake and adjacent wetland. The marsh provides a different habitat from the rocky banks at Kaneo.",
+          "details": "Observe reeds and open-water transitions from public paths. Keep habitats and water channels free of disturbance.",
+          "visit": "Approach along the eastern lakefront from the harbour and use the map for the marsh boundary. Avoid unmarked routes into reeds or soft ground.",
+          "photo": "Use a long lens for birds or the reed margin; do not move vegetation for a clear shot.",
+          "q": "Is the wetland a swimming stop?",
+          "a": "Plan for observation from available public paths and use separately designated bathing areas.",
+          "manager": "Ask the Municipality of Ohrid about local paths and any current access measures. Ramsar documents the wetland designation and does not operate the site."
+        },
+        "mk": {
+          "title": "Студенчишко Блато во Охрид",
+          "intro": "Истражете го работ на мочуриштето источно од стариот град со посебна прошетка.",
+          "history": "Рамсарското признавање на Охридското Езеро ја истакнува вредноста на езерото и соседното мочуриште. Тоа е различно живеалиште од карпестиот брег кај Канео.",
+          "details": "Од јавни патеки набљудувајте ги трската и преминот кон отворена вода. Не нарушувајте ги каналите и живеалиштата.",
+          "visit": "Од пристаништето одете по источниот кеј и користете ја картата за границата. Избегнувајте необележен мек терен.",
+          "photo": "За птици и трска користете подолг објектив. Не поместувајте вегетација.",
+          "q": "Дали блатото е место за пливање?",
+          "a": "Набљудувајте од јавни патеки; за капење користете посебно означени места.",
+          "manager": "За локалните патеки и мерките за пристап прашајте ја Општина Охрид. Рамсар го документира статусот на водното живеалиште и не управува со местото."
+        },
+        "zh": {
+          "title": "奥赫里德斯图登奇什特湿地",
+          "intro": "从老城向东另走一段湖滨路线，观察湿地边缘。",
+          "history": "奥赫里德湖的《湿地公约》指定涵盖湖泊和毗邻湿地价值。这里的栖息地不同于卡内奥的岩岸。",
+          "details": "从开放路径观察芦苇和水面交界，避免扰动水道及栖息环境。",
+          "visit": "从港口沿东侧湖滨前往，借地图识别湿地边界。不走未标记的芦苇或软泥路段。",
+          "photo": "以长焦拍鸟类或芦苇边缘，不为构图挪动植被。",
+          "q": "可以来湿地游泳吗？",
+          "a": "这里适合在开放步道上观察。游泳请去另行指定的区域。",
+          "manager": "当地步道和通行措施请向奥赫里德市政府核实。《湿地公约》秘书处记录保护地认定，不负责现场运营。"
+        }
+      },
+      "authorityUrl": "https://ohrid.gov.mk/",
+      "authorityName": "Municipality of Ohrid"
+    },
+    {
+      "slug": "biljana-springs",
+      "category": "nature",
+      "map": "Biljanini Izvori Biljana Springs Ohrid North Macedonia",
+      "source": "https://mkd.mk/makedonija/ohrid-sos-inicira-zashtitna-zona-okolu-biljanini-izvori/",
+      "publisher": "MKD.mk · Ohrid SOS",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Biljana Springs in Ohrid",
+          "intro": "Make a short inland detour from the lakefront to a spring associated with local tradition.",
+          "history": "Biljana’s name is part of Ohrid’s local cultural memory. The spring belongs to a different lakeside setting from the much larger Saint Naum complex.",
+          "details": "Look at the spring basin and the boundary between built paths and flowing water. Water conditions can vary.",
+          "visit": "Head out from the central waterfront toward Biljanini Izvori; use the specific spring pin, not the nearby sports facilities of the same name.",
+          "photo": "Frame the basin or the outlet from a public path without stepping onto wet masonry.",
+          "q": "Is the spring at Saint Naum?",
+          "a": "No. This stop is in Ohrid. Saint Naum Springs are farther south.",
+          "manager": "The Municipality of Ohrid is the municipal contact for public-space access and local conditions."
+        },
+        "mk": {
+          "title": "Билјанини Извори во Охрид",
+          "intro": "Направете кратко свртување од брегот кон извор поврзан со локалната традиција.",
+          "history": "Името на Билјана е дел од охридската културна меморија. Ова е различен предел од големиот комплекс кај Свети Наум.",
+          "details": "Погледнете ги изворскиот базен и границата меѓу патеката и водата. Водостојот може да се менува.",
+          "visit": "Од централниот кеј упатете се кон Билјанини Извори. Побарајте го самиот извор, а не истоимените спортски објекти.",
+          "photo": "Сликајте ги базенот или истекот од јавната патека без да стапнувате на мокрите камења.",
+          "q": "Дали изворот е кај Свети Наум?",
+          "a": "Не. Тој е во градот Охрид, а изворите кај Свети Наум се појужно.",
+          "manager": "Општина Охрид е општински контакт за пристапот до јавниот простор и за локалните услови."
+        },
+        "zh": {
+          "title": "奥赫里德比利亚娜泉",
+          "intro": "从湖滨向内陆绕一小段，看看与地方传统相联的泉。",
+          "history": "比利亚娜是奥赫里德地方文化记忆中的名字。这处市区泉水与远处的圣瑙姆泉区规模和环境都不同。",
+          "details": "观察泉池及人工路径与流水的交界，水量和水位可能变化。",
+          "visit": "从市中心湖滨前往比利亚娜泉，地图上找泉水本身，避开同名的体育设施标点。",
+          "photo": "从公共步道拍池子或出水口，不踏湿滑石面。",
+          "q": "这处泉在圣瑙姆吗？",
+          "a": "不在。这里属于奥赫里德市区，圣瑙姆泉在更南边。",
+          "manager": "奥赫里德市政府是公共空间通行及现场情况的市政咨询机构。"
+        }
+      },
+      "authorityUrl": "https://ohrid.gov.mk/",
+      "authorityName": "Municipality of Ohrid"
+    },
+    {
+      "slug": "raica-archaeological-park",
+      "category": "archaeology",
+      "map": "Archeo Park Raica Monastery Roman Bath Ohrid North Macedonia",
+      "source": "https://ohridtouristassociation.com/2019/01/26/sustainable-tourism-at-archeological-settlement-in-ohrid-raica/",
+      "publisher": "Ohrid Tourist Association",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Raica Archaeological Park in Ohrid",
+          "intro": "A separate archaeology stop centred on a Roman bath and an early Christian basilica.",
+          "history": "The Ohrid Tourist Association describes a Roman bathing complex and a later basilica at Raica. Compare the different uses of the site over time.",
+          "details": "Where the route is open, look for the layout of the remains before identifying individual building elements. Avoid interpreting every wall as a bath.",
+          "visit": "Use the association’s site information to confirm the entrance and current access before leaving the old-town circuit.",
+          "photo": "Shoot a wider view from a permitted path to show foundations in context, without stepping between them.",
+          "q": "Is this the same as Mančevci?",
+          "a": "Raica is a separate archaeological site with a bath as well as a basilica.",
+          "manager": "The Ohrid Tourist Association publishes the archaeology initiative. The NI Institute and Museum of Ohrid is the regional heritage contact. Confirm current public access with the association."
+        },
+        "mk": {
+          "title": "Археолошки парк Рајца во Охрид",
+          "intro": "Посебен археолошки локалитет со римски терми и ранохристијанска базилика.",
+          "history": "Охридското туристичко здружение опишува римска бања и подоцнежна базилика во Рајца. Споредете ги двете намени низ времето.",
+          "details": "Ако е отворен приодот, прво погледнете го распоредот на остатоците. Не толкувајте го секој ѕид како дел од бањата.",
+          "visit": "Пред да ја напуштите староградската рута, проверете ги точниот влез и пристапот преку здружението.",
+          "photo": "Сликајте пошироко од дозволена патека за да се видат темелите во целина. Не стапнувајте меѓу нив.",
+          "q": "Дали е исто како Манчевци?",
+          "a": "Рајца е посебен локалитет, со бања покрај базиликата.",
+          "manager": "Охридското туристичко здружение ја објавува археолошката иницијатива. НУ Завод и Музеј – Охрид е регионален контакт за наследството. За пристап прашајте го здружението."
+        },
+        "zh": {
+          "title": "奥赫里德拉伊察考古公园",
+          "intro": "以罗马浴场和早期基督教巴西利卡为中心的独立考古点。",
+          "history": "奥赫里德旅游协会在拉伊察记录了罗马浴场及年代更晚的巴西利卡。可比较同一地点在不同时期的用途。",
+          "details": "路线开放时，先观察遗址平面再辨认构件。并非每道墙基都是浴场的一部分。",
+          "visit": "离开老城路线前，从协会资料核对入口和当前通行安排。",
+          "photo": "可从允许进入的路径取宽画面，让墙基相对位置清楚可见，不跨入遗迹。",
+          "q": "它和曼切夫齐遗址一样吗？",
+          "a": "拉伊察是另一处遗址，除巴西利卡外还有浴场。",
+          "manager": "奥赫里德旅游协会公布了考古游览项目，奥赫里德文物保护研究所及博物馆是地区文物咨询机构。当前开放安排请向协会确认。"
+        }
+      },
+      "authorityUrl": "https://muzejohrid.mk/en/",
+      "authorityName": "NI Institute and Museum of Ohrid"
+    },
+    {
+      "slug": "st-clement-lesser",
+      "category": "churches",
+      "map": "Saint Clement the Lesser Mali Sveti Kliment Church Ohrid North Macedonia",
+      "source": "https://www.academia.edu/165137378/THE_PAINTING_PROGRAM_IN_THE_LESSER_SAINT_CLEMENT_S_CHURCH_IN_OHRID",
+      "publisher": "The Painting Program in the Lesser Saint Clement’s Church in Ohrid",
+      "photos": [],
+      "copy": {
+        "en": {
+          "title": "Saint Clement the Lesser in Ohrid",
+          "intro": "Find the smaller church of Saint Clement on the lower old-town lanes.",
+          "history": "The church is the subject of separate scholarship on its painted programme. Its name is easily confused with the Saint Clement associations of other Ohrid monuments.",
+          "details": "Read it as a small urban church, with the relationship to surrounding buildings visible from the street. Confirm any interior visit locally.",
+          "visit": "Look for Mali Sveti Kliment near the Bolnički churches. Use the full name in your search and do not route to Plaošnik.",
+          "photo": "Take an exterior view showing the lane and entrance; seek permission before taking images of frescoes.",
+          "q": "Is this the church at Plaošnik?",
+          "a": "They are separate churches. The Plaošnik church also bears the dedication to Saint Panteleimon.",
+          "manager": "The Diocese of Debar and Kičevo is the local Macedonian Orthodox point of contact for worship and church visits. Confirm opening and photography with the church attendant."
+        },
+        "mk": {
+          "title": "Мал Свети Климент во Охрид",
+          "intro": "Побарајте ја помалата Климентова црква во долните староградски улички.",
+          "history": "Црквата е предмет на посебни истражувања на живописот. Името лесно се меша со другите охридски споменици поврзани со Климент.",
+          "details": "Погледнете ја како мал градски храм, со односот кон соседните куќи видлив од улица. За внатре прашајте локално.",
+          "visit": "Побарајте Мал Свети Климент кај болничките цркви. Користете го целото име наместо Плаошник.",
+          "photo": "Сликајте ги влезот и улицата. Побарајте дозвола пред да фотографирате фрески.",
+          "q": "Дали е ова црквата на Плаошник?",
+          "a": "Тоа се посебни цркви. Храмот на Плаошник го носи и името на Свети Пантелејмон.",
+          "manager": "Дебарско-кичевската епархија е локалниот контакт на МПЦ за богослужба и црковна посета. За пристап и фотографирање прашајте и на влезот."
+        },
+        "zh": {
+          "title": "奥赫里德小圣克利门特教堂",
+          "intro": "在老城低处街巷寻找这座规模较小的圣克利门特教堂。",
+          "history": "该教堂的壁画构成有专门研究。它的名字易与奥赫里德其他同圣克利门特有关的遗迹混淆。",
+          "details": "把它当作小型城市教堂来看，从街上观察它与周围民居的相对位置。入内须现场询问。",
+          "visit": "在博尔尼奇基教堂附近搜索完整名称 Mali Sveti Kliment，避免被导航带到普拉奥什尼克。",
+          "photo": "从街上拍摄入口和巷道关系。拍壁画前应询问是否允许。",
+          "q": "它是普拉奥什尼克遗址里的教堂吗？",
+          "a": "不是同一座。普拉奥什尼克内的教堂还供奉圣潘捷列伊蒙。",
+          "manager": "德巴尔—基切沃教区是马其顿东正教会在当地的礼拜及教堂参访咨询机构。开放与拍摄安排请同时向现场人员确认。"
+        }
+      },
+      "authorityUrl": "https://dke.org.mk/kontakt/",
+      "authorityName": "Diocese of Debar and Kičevo"
+    }
+  ]
+}

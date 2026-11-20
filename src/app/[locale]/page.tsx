@@ -1,3 +1,7 @@
+import { notFound } from 'next/navigation';
+import { hasLocale } from 'next-intl';
+import { routing } from '@/i18n/routing';
+import NearbyPlaces from '@/components/NearbyPlaces';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -22,6 +26,7 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
   return (
@@ -42,6 +47,7 @@ export default async function HomePage({
         <Reviews />
         <FAQSection />
         <MapEmbed />
+        <NearbyPlaces locale={locale} compact />
       </main>
       <Footer />
     </>

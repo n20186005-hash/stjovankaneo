@@ -1,5 +1,6 @@
 'use client';
 
+import { useParams } from 'next/navigation';
 import { useLocale } from 'next-intl';
 import { useRouter, usePathname } from '@/i18n/routing';
 import { routing, type Locale } from '@/i18n/routing';
@@ -15,6 +16,7 @@ export default function LanguageToggle() {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
+  const { slug } = useParams<{ slug?: string }>();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -34,6 +36,10 @@ export default function LanguageToggle() {
     // 如果当前已经在目标语言，不执行任何操作
     if (next === locale) return;
 
+    if (pathname === '/nearby/[slug]') {
+      if (slug) router.replace({ pathname, params: { slug } }, { locale: next });
+      return;
+    }
     router.replace(pathname, { locale: next });
   }
 

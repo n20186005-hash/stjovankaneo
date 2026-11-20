@@ -16,6 +16,8 @@ export const routing = defineRouting({
     '/opening-hours': '/opening-hours',
     '/photo-spots': '/photo-spots',
     '/history': '/history',
+    '/nearby': '/nearby',
+    '/nearby/[slug]': '/nearby/[slug]',
     '/ohrid-old-town-walking-route': '/ohrid-old-town-walking-route',
   },
 });
