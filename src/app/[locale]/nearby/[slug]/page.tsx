@@ -9,10 +9,8 @@ import Footer from '@/components/Footer';
 type Route = { locale: string; slug: string };
 type Props = { params: Promise<Route> };
 
-export const dynamicParams = false;
-export function generateStaticParams() {
-  return places.map(({ slug }) => ({ slug }));
-}
+// Resolve the catalog at request time on Workers. getPlace rejects unknown slugs.
+export const dynamic = 'force-dynamic';
 
 function getPlace({ locale, slug }: Route) {
   if (!hasLocale(routing.locales, locale)) notFound();
