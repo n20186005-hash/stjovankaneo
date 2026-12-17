@@ -34,6 +34,15 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const { locale, place, copy, labels } = getPlace(await params);
   setRequestLocale(locale);
+  const faq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: copy.faq.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
   const group = places.filter((entry) => entry.category === place.category);
   const current = group.indexOf(place);
   const related = [...group.slice(current + 1), ...group.slice(0, current)].slice(0, 3);
@@ -77,11 +86,20 @@ export default async function Page({ params }: Props) {
           <section key={heading}>
             <h2 className="mb-2 text-2xl font-semibold">{heading}</h2>
             <p>{body}</p>
+            {heading === labels.details && <p className="mt-3">{copy.insight}</p>}
           </section>
         ))}
         <section>
           <h2 className="mb-3 text-2xl font-semibold">{labels.faq}</h2>
-          <dl><dt className="font-semibold">{copy.q}</dt><dd className="mt-1">{copy.a}</dd></dl>
+          <dl className="space-y-4">
+            {copy.faq.map(({ q, a }) => (
+              <div key={q}>
+                <dt className="font-semibold">{q}</dt>
+                <dd className="mt-1">{a}</dd>
+              </div>
+            ))}
+          </dl>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq).replace(/</g, '\\u003c') }} />
         </section>
         <nav aria-label={labels.related}>
           <h2 className="mb-3 text-2xl font-semibold">{labels.related}</h2>

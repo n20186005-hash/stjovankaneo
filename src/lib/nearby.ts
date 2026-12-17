@@ -4,7 +4,7 @@ import catalog from '@/messages/nearby.json';
 const domain = 'https://stjovankaneo.com';
 export const places = catalog.places;
 export const nearbyLabels = catalog.labels;
-export const checkedOn = '2026-11-20';
+export const checkedOn = '2026-12-17';
 
 export function nearbyPath(locale: Locale, slug?: string) {
   return `/${locale}/nearby${slug ? `/${slug}` : ''}`;
