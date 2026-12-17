@@ -461,29 +461,75 @@
       ]
     },
     "oldTownRoute": {
-      "title": "Ohrid Old Town Walking Route — Kaneo, Plaošnik & St. Sophia",
-      "intro": "A self-guided circular walk linking Ohrid's three headline sights on the cliffside peninsula. Allow 2.5–3.5 hours at a relaxed pace, with time for photos and a lakeside coffee.",
+      "title": "Ohrid Old Town walk to St John at Kaneo via Potpesh or Plaošnik",
+      "intro": "From St Sophia, follow the shore to reach the church door first. For a view of the red roof against Lake Ohrid before you arrive, start uphill towards Plaošnik. Allow half a day if you want to explore both levels of the Old Town.",
       "faqTitle": "Frequently Asked Questions",
       "relatedTitle": "Related Guides",
       "sections": [
-        { "heading": "Overview & Stats", "content": "A loop of about 4 km taking 2.5–3.5 hours. Difficulty is moderate: mostly flat along the lake but with stone steps and an uphill section to Plaošnik. Start at the Church of St. Sophia in the Old Town." },
-        { "heading": "Stop 1 — Church of St. Sophia", "content": "An 11th-century Byzantine cathedral famous for its frescoes (allow ~20 minutes). From here step down toward the lake and join the Kaneo Boardwalk." },
-        { "heading": "Stop 2 — Kaneo Boardwalk", "content": "Walk the picturesque wooden path along the cliff edge toward Kaneo Beach (about 15 minutes). There are lakeside cafes where you can pause for a coffee." },
-        { "heading": "Stop 3 — St. John at Kaneo", "content": "Climb the stone steps to the cliff-top church, then continue up the pine hill behind it for the classic viewpoint (allow ~45 minutes including photos)." },
-        { "heading": "Stop 4 — Plaošnik (St. Clement)", "content": "Continue uphill to the archaeological site of Plaošnik and the rebuilt Church of St. Clement (allow ~40 minutes). The hilltop offers wide views back toward Kaneo." },
-        { "heading": "Stop 5 — Return via Old Town Alleys", "content": "Walk back down through the Old Town's stone alleys, passing antique shops and cafes (about 30 minutes), completing the loop at St. Sophia." },
-        { "heading": "What to Bring & Tips", "content": "Carry water, wear non-slip shoes, and bring sun protection in summer. Start in the morning to avoid midday heat and crowds. Interior entries are separate small fees (cash); there is no combined ticket." }
+        {
+          "heading": "From the harbour to St Sophia",
+          "content": "From Ohrid harbour, follow the waterfront into the Old Town with the lake on your left. Head for the Church of St Sophia (Св. Софија). Save this spot on your map as the start and finish of the loop. If you plan to go inside St Sophia, check the door notice before heading on to Kaneo."
+        },
+        {
+          "heading": "Along the water via Potpesh",
+          "content": "From St Sophia, head down to the lake for the wooden boardwalk. Keep the water on your left and follow the shore past Potpesh (Потпеш). At this little cove you still have the fishing neighbourhood of Kaneo ahead of you. Continue to Kaneo beach, then take the steps up from the waterfront."
+        },
+        {
+          "heading": "At the church door",
+          "content": "Look for Св. Јован Богослов on the cliff above the beach. Stop here for a close look at the brickwork around the windows. The Diocese of Debar and Kičevo says the church opens daily but gives no fixed visiting hours. Check the notice at the entrance and ask before taking photos inside. If a service is under way, leave the doorway clear."
+        },
+        {
+          "heading": "Where to see the roof against the lake",
+          "content": "Take the path uphill behind the church towards Plaošnik. Look back as you climb. Once you can see water beyond the dome, you have the angle that is missing at the door. Stay on the path and let others pass before stopping. For just this view you can turn back here."
+        },
+        {
+          "heading": "Complete the loop or retrace your steps",
+          "content": "For the longer walk, keep climbing to Plaošnik (Плаошник) and the Church of Saints Clement and Panteleimon. Return through the Old Town lanes downhill to St Sophia. If you prefer the shore, go back down to Kaneo beach and follow the boardwalk with the lake on your right."
+        },
+        {
+          "heading": "Starting on the hill instead",
+          "content": "From St Sophia climb towards the Ancient Theatre, then follow the upper streets towards Plaošnik. From there descend through the pines towards Kaneo. Pause above the church for the view before going down to the entrance. Check the lakeside path before committing to the return via Potpesh."
+        }
       ],
       "faq": [
-        { "q": "How long does the walking route take?", "a": "About 2.5–3.5 hours at a relaxed pace, including photo stops and a coffee break." },
-        { "q": "Is it suitable for families?", "a": "Yes, but there are many stone steps and some uphill walking, so strollers are difficult and young children need supervision." },
-        { "q": "Do I need a guide?", "a": "It is self-guided and well signed; a map helps. A local guide is optional if you want deeper historical context." },
-        { "q": "Where should I start the walk?", "a": "At the Church of St. Sophia in Ohrid Old Town, which connects to the Kaneo Boardwalk." }
+        {
+          "q": "How much time should I leave for the walk?",
+          "a": "Budget about three hours for the loop with photo stops and a break. If you have a fixed departure, visit Kaneo first and decide there whether you have time for Plaošnik."
+        },
+        {
+          "q": "What if the boardwalk is closed or waves wash over it?",
+          "a": "Turn back to St Sophia. Ask locally about the upper approach via Plaošnik. If the shore remains impassable, allow for the climb back up from Kaneo too."
+        },
+        {
+          "q": "Can I avoid steps with a stroller?",
+          "a": "The beach approach ends in steps and the upper approach involves a sloping descent. Neither is a reliable step-free route. With a stroller, consider a shorter harbour walk."
+        },
+        {
+          "q": "Which destination should I put in my map?",
+          "a": "Choose St John at Kaneo (Св. Јован Богослов – Канео) for the church. A pin for Kaneo beach takes you to the water below it. Add Potpesh as a waypoint if you want the lakeside route."
+        },
+        {
+          "q": "Can I see the church if the door is shut?",
+          "a": "If the upper path is open, you can see the roof and lake from there. Save the interior for another visit and respect any barriers around the grounds."
+        },
+        {
+          "q": "When should I turn back near sunset?",
+          "a": "Check the steps and boardwalk on the way out. If you would rather cross them in daylight, skip the extra climb to Plaošnik and leave the viewpoint while you can still see the footing clearly."
+        }
       ],
       "related": [
-        { "slug": "how-to-get-to-st-john-at-kaneo", "label": "How to Get Here" },
-        { "slug": "photo-spots", "label": "Photo Spots" },
-        { "slug": "history", "label": "History" }
+        {
+          "slug": "how-to-get-to-st-john-at-kaneo",
+          "label": "How to Get Here"
+        },
+        {
+          "slug": "photo-spots",
+          "label": "Photo Spots"
+        },
+        {
+          "slug": "history",
+          "label": "History"
+        }
       ]
     }
   }

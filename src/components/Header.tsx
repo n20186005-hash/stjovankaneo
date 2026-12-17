@@ -12,10 +12,10 @@ export default function Header({ solid = false }: { solid?: boolean }) {
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handler, { passive: true });
-    const opaque = solid || scrolled;
-
-  return () => window.removeEventListener('scroll', handler);
+    return () => window.removeEventListener('scroll', handler);
   }, []);
+
+  const opaque = solid || scrolled;
 
   return (
     <header

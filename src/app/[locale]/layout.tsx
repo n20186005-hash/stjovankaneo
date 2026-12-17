@@ -158,61 +158,6 @@ export default async function LocaleLayout({
     sameAs: [MAPS_SHARE_URL, GOVT_TOURISM_URL],
   };
 
-  const faqLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: locale === 'mk'
-          ? `Каде се наоѓа ${fullName}?`
-          : locale === 'zh'
-            ? `${fullName}位于哪里？`
-            : `Where is ${fullName} located?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: locale === 'mk'
-            ? `${fullName} (${shortName}) се наоѓа во ${city}, ${country}, на карпа над Охридското Езеро. Поштенски код: 6000.`
-            : locale === 'zh'
-              ? `${fullName}（${shortName}）位于${country}${city}奥赫里德湖畔的悬崖之上，邮编6000。`
-              : `${fullName} (${shortName}) is located in ${city}, ${countryEn}, perched on a cliff above Lake Ohrid. Postal code 6000.`,
-        },
-      },
-      {
-        '@type': 'Question',
-        name: locale === 'mk'
-          ? `Дали посетата на ${shortName} е бесплатна?`
-          : locale === 'zh'
-            ? `参观${shortName}需要门票吗？`
-            : `Is ${shortName} free to visit?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: locale === 'mk'
-            ? `Надворешниот дел и карпестата тераса на ${fullName} се бесплатни и достапни 24/7 во текот на целата година. За влез во внатрешноста и разгледување на средновековните фрески се плаќа билет (околу 150 денари / ~2,5 евра, само готовина; цените проверени октомври 2026).`
-            : locale === 'zh'
-              ? `${fullName}的外部及悬崖区域全年24小时免费开放；进入教堂内部观赏中世纪壁画需购买门票（约150第纳尔，约2.5欧元，仅收现金；价格于2026年10月核实）。`
-              : `The exterior and cliff area of ${fullName} are open 24/7 free of charge year-round. Interior access to view the medieval frescoes requires a ticket (approx. 150 MKD / ~2.5 EUR, cash only; price checked October 2026).`,
-        },
-      },
-      {
-        '@type': 'Question',
-        name: locale === 'mk'
-          ? `Кога е најдобро време за посета на ${shortName}?`
-          : locale === 'zh'
-            ? `${shortName}的最佳游览时间是什么时候？`
-            : `What is the best time to visit ${shortName}?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: locale === 'mk'
-            ? `Посетете ја ${fullName} околу еден час пред зајдисонце за најубаво светло врз црвената фасада и Охридското Езеро. Во лето, рано наутро или доцна попладне е најдобро за избегнување гужви.`
-            : locale === 'zh'
-              ? `建议在日落前一小时（黄金时刻）到访${fullName}，此时阳光洒在红砖与湖面上，观景与拍摄效果最佳。夏季建议清晨或傍晚避开人流。`
-              : `Visit ${fullName} one hour before sunset (golden hour) for the best light on the red-brick facade and Lake Ohrid. In summer, early morning or late afternoon avoids crowds.`,
-        },
-      },
-    ],
-  };
-
   return (
     <html lang={locale === 'mk' ? 'mk' : locale === 'zh' ? 'zh-CN' : 'en'} suppressHydrationWarning>
       <head>
@@ -221,10 +166,6 @@ export default async function LocaleLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
         />
         <script
           dangerouslySetInnerHTML={{

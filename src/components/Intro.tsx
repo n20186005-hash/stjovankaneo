@@ -74,7 +74,7 @@ export default function Intro() {
             color: 'var(--text-muted)',
           }}
         >
-          <span className="whitespace-nowrap font-mono">{t('breadcrumbLine')}</span>
+          <span className="whitespace-normal font-mono">{t('breadcrumbLine')}</span>
         </nav>
 
         <p

@@ -65,7 +65,7 @@ export default async function TopicPage({
     description,
     inLanguage: locale,
     datePublished: '2026-10-09',
-    dateModified: '2026-10-09',
+    dateModified: slug === 'ohrid-old-town-walking-route' ? '2026-12-17' : '2026-10-09',
     publisher: {
       '@type': 'Organization',
       name: SITE_NAMES[locale] || SITE_NAMES.en,
