@@ -75,9 +75,15 @@ export default async function Page({ params }: Props) {
         )}
         {place.photos.map((photo) => (
           <figure key={photo.source}>
-            <img src={photo.url} alt={photo.caption[locale]} width={500} height={750} loading="lazy" className="h-auto max-w-full rounded-xl" />
+            <img src={photo.url} alt={photo.caption[locale]} width={500} height={'height' in photo ? Math.round(500 * photo.height / photo.width) : 750} loading="lazy" className="h-auto max-w-full rounded-xl" />
             <figcaption className="mt-2 text-sm">
-              {photo.caption[locale]} · <a className="underline" href={photo.source}>{photo.author}</a> ·{' '}
+              {photo.caption[locale]} ·{' '}
+              <a className="underline" href={photo.source} title={'title' in photo ? photo.title : undefined}>
+                {photo.author}
+              </a>
+              {'authorSite' in photo && <>, <a className="underline" href={photo.authorSite}>delso.photo</a></>}
+              {'title' in photo && !photo.license.endsWith('4.0') && <> · <cite>{photo.title}</cite></>}
+              {' · '}
               <a className="underline" href={photo.licenseUrl}>{photo.license}</a>
             </figcaption>
           </figure>

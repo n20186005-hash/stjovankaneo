@@ -190,7 +190,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/saint-sophia.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Sophia_(Ohrid).jpg",
+          "author": "Petar Milošević",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The two-storey arcade of St Sophia, Ohrid",
+            "mk": "Двокатната аркада на „Св. Софија“ во Охрид",
+            "zh": "圣索菲亚教堂的双层拱廊"
+          },
+          "title": "St Sophia (Ohrid).jpg",
+          "width": 960,
+          "height": 601
+        }
+      ],
       "authorityUrl": "https://dke.org.mk/kontakt/",
       "authorityName": "Diocese of Debar and Kičevo"
     },
@@ -310,7 +326,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/ancient-theatre.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ancient_Macedonian_Theatre_of_Ohrid_3.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Curved stone seating at the Ancient Theatre of Ohrid",
+            "mk": "Камените трибини на Античкиот театар во Охрид",
+            "zh": "奥赫里德古剧场的弧形石座"
+          },
+          "title": "Ancient Macedonian Theatre of Ohrid 3.jpg",
+          "width": 960,
+          "height": 671
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -430,7 +462,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/samuel-fortress.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Samuel%27s_Fortress_Ohrid_1.jpg",
+          "author": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The ramparts of Samuel’s Fortress above Ohrid",
+            "mk": "Бедемите на Самуиловата тврдина над Охрид",
+            "zh": "俯瞰奥赫里德的萨缪尔堡垒城墙"
+          },
+          "title": "Samuel's Fortress Ohrid 1.jpg",
+          "width": 960,
+          "height": 691
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -683,7 +731,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/museum-on-water.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bay_of_the_bones_in_Ohrid.jpg",
+          "author": "Виолетова",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Reconstructed lakeside dwellings on piles at the Bay of Bones",
+            "mk": "Обновената наколна населба во Заливот на Коските",
+            "zh": "白骨湾水面上重建的桩屋聚落"
+          },
+          "title": "Bay of the bones in Ohrid.jpg",
+          "width": 960,
+          "height": 519
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -803,7 +867,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/ohrid-icon-gallery.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sv._Bogorodica_Perivlepta_in_Ohrid_010.jpg",
+          "author": "Rašo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "The Icon Gallery’s wooden balcony and outside stairs in the Peribleptos courtyard",
+            "mk": "Дрвениот чардак и надворешните скали на Галеријата на икони кај Перивлепта",
+            "zh": "佩里夫莱普托斯院内圣像馆的木廊和外楼梯"
+          },
+          "title": "Sv. Bogorodica Perivlepta in Ohrid 010.jpg",
+          "width": 960,
+          "height": 643
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -923,7 +1003,24 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/plaosnik.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sitio_arqueol%C3%B3gico_de_Plaosnik,_Ohrid,_Macedonia,_2014-04-17,_DD_33.JPG",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "Stone foundations at Plaošnik overlooking Lake Ohrid",
+            "mk": "Камените темели на Плаошник со поглед кон Охридското Езеро",
+            "zh": "普拉奥什尼克遗址的石砌地基和远处的奥赫里德湖"
+          },
+          "title": "Sitio arqueológico de Plaosnik, Ohrid, Macedonia, 2014-04-17, DD 33.JPG",
+          "width": 960,
+          "height": 505,
+          "authorSite": "https://delso.photo/"
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -1043,7 +1140,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/upper-gate.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Gorna_porta%22_-_upper_gate,_Ohrid,_Macedonia.jpg",
+          "author": "BrankaVV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The approach to Ohrid’s Upper Gate",
+            "mk": "Приодот до Горна порта во Охрид",
+            "zh": "通往奥赫里德老城上门的道路"
+          },
+          "title": "\"Gorna porta\" - upper gate, Ohrid, Macedonia.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -1163,7 +1276,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/manchevci-basilica.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D1%87%D0%B5%D0%B2%D1%86%D0%B8_(7).JPG",
+          "author": "Rašo",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": {
+            "en": "Columns and floor remains at the Mančevci basilica",
+            "mk": "Столбови и остатоци од подот на базиликата Манчевци",
+            "zh": "曼切夫齐巴西利卡遗址的立柱和地坪"
+          },
+          "title": "Манчевци (7).JPG",
+          "width": 960,
+          "height": 540
+        }
+      ],
       "authorityUrl": "https://muzejohrid.mk/en/",
       "authorityName": "NI Institute and Museum of Ohrid"
     },
@@ -1283,7 +1412,23 @@
           ]
         }
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/peribleptos.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Theotokos_Peribleptos_Ohrid.jpg",
+          "author": "Ymblanter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The domes and bell tower of the Peribleptos church complex",
+            "mk": "Куполите и камбанаријата на „Св. Богородица Перивлепта“",
+            "zh": "佩里夫莱普托斯教堂的穹顶和钟楼"
+          },
+          "title": "Church of the Theotokos Peribleptos Ohrid.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "authorityUrl": "https://dke.org.mk/kontakt/",
       "authorityName": "Diocese of Debar and Kičevo"
     },
@@ -1293,7 +1438,23 @@
       "map": "St Clement of Ohrid Square Ohrid North Macedonia",
       "source": "https://www.smartohrid.mk/en/place/plostad-sv-kliment",
       "publisher": "Smart Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/st-clement-square.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Monument_of_Clement_of_Ohrid_in_Ohrid.JPG",
+          "author": "Avi1111 dr. avishai teicher",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Tome Serafimovski’s monument to St Clement on the harbour square",
+            "mk": "Споменикот на св. Климент од Томе Серафимовски на плоштадот кај пристаништето",
+            "zh": "港口广场上由托梅·塞拉菲莫夫斯基创作的圣克利门特纪念像"
+          },
+          "title": "Monument of Clement of Ohrid in Ohrid.JPG",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "copy": {
         "en": {
           "title": "St. Clement of Ohrid Square",
@@ -1413,7 +1574,23 @@
       "map": "Lower Gate Dolna Porta Tsar Samoil Ohrid North Macedonia",
       "source": "https://muzejohrid.mk/tsar-samuels-fortress/",
       "publisher": "NI Institute and Museum – Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/lower-gate.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ohrid,_br%C3%A1na.jpg",
+          "author": "Aktron",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The lane by the former Lower Gate, with the sign for the Bolnička church",
+            "mk": "Уличката кај некогашната Долна порта со патоказот за „Св. Богородица Болничка“",
+            "zh": "旧下门一带的街巷，右侧可见圣母博尔尼奇卡教堂的路牌"
+          },
+          "title": "Ohrid, brána.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "copy": {
         "en": {
           "title": "Lower Gate in Ohrid",
@@ -1533,7 +1710,23 @@
       "map": "Saint Nicholas Bolnicki Church Ohrid North Macedonia",
       "source": "https://official.ohrid.gov.mk/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%85%D1%80%D0%B8%D0%B4/",
       "publisher": "Општина Охрид",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/st-nicholas-bolnichki.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%91%D0%BE%D0%BB%D0%BD%D0%B8%D1%87%D0%BA%D0%B8.jpg",
+          "author": "Onosim",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "Twin bell openings above the roof of St Nicholas Bolnički",
+            "mk": "Двата отвора за камбани над покривот на „Св. Никола Болнички“",
+            "zh": "圣尼古拉博尔尼奇基教堂屋顶上的双钟开口"
+          },
+          "title": "Свети Никола Болнички.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "copy": {
         "en": {
           "title": "Saint Nicholas Bolnički",
@@ -1653,7 +1846,23 @@
       "map": "Holy Mother of God Bolnicka Church Ohrid North Macedonia",
       "source": "https://official.ohrid.gov.mk/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%85%D1%80%D0%B8%D0%B4/",
       "publisher": "Општина Охрид",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/mother-god-bolnicka.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2._%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%B0_%D0%91%D0%BE%D0%BB%D0%BD%D0%B8%D1%87%D0%BA%D0%B0.jpg",
+          "author": "Silfiriel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "Stone walls and tiled roofs of the Church of the Mother of God Bolnička",
+            "mk": "Камените ѕидови и покривот со ќерамиди на „Св. Богородица Болничка“",
+            "zh": "圣母博尔尼奇卡教堂的石墙与瓦顶"
+          },
+          "title": "Св. Богородица Болничка.jpg",
+          "width": 960,
+          "height": 638
+        }
+      ],
       "copy": {
         "en": {
           "title": "Holy Mother of God Bolnička",
@@ -1773,7 +1982,23 @@
       "map": "Ali Pasha Mosque Old Bazaar Ohrid North Macedonia",
       "source": "https://visitohrid.com.mk/cultural-attractions/",
       "publisher": "Visit Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/ali-pasha-mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ohrid,_North_Macedonia_2022-8_-_Ali_Pasha_Mosque_seen_from_street_of_shops.jpg",
+          "author": "Sharon Hahn Darlin",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "caption": {
+            "en": "Ali Pasha Mosque seen above the shops in the Ohrid bazaar",
+            "mk": "Али-пашината џамија над дуќаните во охридската чаршија",
+            "zh": "从奥赫里德市集店铺间望向阿里帕夏清真寺"
+          },
+          "title": "Ohrid, North Macedonia 2022-8 - Ali Pasha Mosque seen from street of shops.jpg",
+          "width": 960,
+          "height": 1280
+        }
+      ],
       "copy": {
         "en": {
           "title": "Ali Pasha Mosque in Ohrid",
@@ -1893,7 +2118,23 @@
       "map": "Halveti Tekke Zeynel Abidin Pasha Mosque Ohrid North Macedonia",
       "source": "https://official.ohrid.gov.mk/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%85%D1%80%D0%B8%D0%B4/",
       "publisher": "Општина Охрид",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/halveti-tekke.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D1%98%D0%BD%D0%B5%D0%BB_%D0%90%D0%B1%D0%B5%D0%B4%D0%B8%D0%BD_%D0%9F%D0%B0%D1%88%D0%B0_%D0%A2%D0%B5%D1%9C%D0%B5.jpg",
+          "author": "Silfiriel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "The courtyard and arched windows of the Zeynel Abedin Pasha Tekke in Ohrid",
+            "mk": "Дворот и заоблените прозорци на Зејнел Абедин-пашиното теќе во Охрид",
+            "zh": "奥赫里德泽伊内尔·阿贝丁帕夏苏菲会所的庭院和拱窗"
+          },
+          "title": "Зејнел Абедин Паша Теќе.jpg",
+          "width": 960,
+          "height": 638
+        }
+      ],
       "copy": {
         "en": {
           "title": "Halveti Tekke in Ohrid",
@@ -2013,7 +2254,23 @@
       "map": "Sinan Celebi Turbe Plaoshnik Ohrid North Macedonia",
       "source": "https://visitohrid.com.mk/cultural-attractions/",
       "publisher": "Visit Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/sinan-celebi-tomb.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D1%80%D0%B1%D0%B5_%D0%A1%D0%B8%D0%BD%D0%B0%D0%BD_%D0%A7%D0%B5%D0%BB%D0%B5%D0%B1%D0%B8.jpg",
+          "author": "CandaB",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The arched façade of Sinan Çelebi’s tomb at Plaošnik",
+            "mk": "Лаковите на турбето на Синан Челеби на Плаошник",
+            "zh": "普拉奥什尼克台地上锡南切莱比陵墓的拱形立面"
+          },
+          "title": "Турбе Синан Челеби.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "copy": {
         "en": {
           "title": "Sinan Çelebi Türbe",
@@ -2133,7 +2390,23 @@
       "map": "Memorial House of Hristo Uzunov 45 Tsar Samoil Ohrid North Macedonia",
       "source": "https://muzejohrid.mk/memorial-house-of-hristo-uzunov/",
       "publisher": "NI Institute and Museum of Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/hristo-uzunov-house.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD-%D0%BA%D1%83%D1%9C%D0%B0_%D0%BD%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE_%D0%A3%D0%B7%D1%83%D0%BD%D0%BE%D0%B2_(1).jpg",
+          "author": "Dandarmkd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The projecting upper floor and passage at Hristo Uzunov’s memorial house",
+            "mk": "Испуштениот кат и преминот кај Спомен-куќата на Христо Узунов",
+            "zh": "乌祖诺夫纪念馆外挑的上层和底部通道"
+          },
+          "title": "Спомен-куќа на Христо Узунов (1).jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "copy": {
         "en": {
           "title": "Hristo Uzunov Memorial House",
@@ -2253,7 +2526,23 @@
       "map": "Memorial House of Grigor Prlichev 66 Ohrid North Macedonia",
       "source": "https://muzejohrid.mk/memorial-house-of-grigor-prlichev/",
       "publisher": "NI Institute and Museum of Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/grigor-prlichev-house.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%82%D0%B0_%D0%BA%D1%83%D1%9C%D0%B0_%D0%BD%D0%B0_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80_%D0%9F%D1%80%D0%BB%D0%B8%D1%87%D0%B5%D0%B2_%D0%B2%D0%BE_%D0%9E%D1%85%D1%80%D0%B8%D0%B4.jpg",
+          "author": "Silfiriel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "The bust on the façade of Grigor Prlichev’s memorial house",
+            "mk": "Бистата на фасадата на Спомен-куќата на Григор Прличев",
+            "zh": "普尔利切夫纪念馆外墙上的半身像"
+          },
+          "title": "Родната куќа на Григор Прличев во Охрид.jpg",
+          "width": 960,
+          "height": 638
+        }
+      ],
       "copy": {
         "en": {
           "title": "Grigor Prlichev Memorial House",
@@ -2373,7 +2662,23 @@
       "map": "Museum and Cultural Center Lapidarium Tsar Samoil 62 Ohrid North Macedonia",
       "source": "https://muzejohrid.mk/museum-and-cultural-center-lapidarium/",
       "publisher": "NI Institute and Museum of Ohrid",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/lapidarium-ohrid.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Lapidarium,_Ohrid_02.jpg",
+          "author": "Мико",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Carved stones and the arched entrance at Ohrid’s Lapidarium",
+            "mk": "Камените релјефи и лачниот влез на охридскиот Лапидариум",
+            "zh": "奥赫里德石刻馆的石雕构件和拱形入口"
+          },
+          "title": "Lapidarium, Ohrid 02.jpg",
+          "width": 960,
+          "height": 720
+        }
+      ],
       "copy": {
         "en": {
           "title": "Ohrid Lapidarium Museum and Cultural Centre",
@@ -2493,7 +2798,23 @@
       "map": "Saint Naum Monastery Ljubanista Ohrid North Macedonia",
       "source": "https://galicica.org.mk/en/cultural-and-historical-heritage/st-naum-monastery/",
       "publisher": "National Park Galičica",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/st-naum-monastery.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Saint_Naum_Monastery_(%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%9D%D0%B0%D1%83%D0%BC_%D0%BA%D0%BE%D0%B4_%D0%9E%D1%85%D1%80%D0%B8%D0%B4%D0%B0,_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0).jpg",
+          "author": "Petar Milošević",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The church of the Holy Archangels at St Naum Monastery",
+            "mk": "Црквата „Св. Архангели“ во манастирот „Св. Наум“",
+            "zh": "圣瑙姆修道院的天使长教堂"
+          },
+          "title": "Saint Naum Monastery (манастир Свети Наум код Охрида, Македонија).jpg",
+          "width": 960,
+          "height": 667
+        }
+      ],
       "copy": {
         "en": {
           "title": "Saint Naum Monastery",
@@ -2613,7 +2934,23 @@
       "map": "Извори на Свети Наум Љубаништа Охрид",
       "source": "https://galicica.org.mk/en/information/",
       "publisher": "Galičica National Park",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/st-naum-springs.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Springs_of_Lake_Ohrid,_St._Naum,_Macedonia.jpg",
+          "author": "miketnorton",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "caption": {
+            "en": "A small boat on the spring pool at St Naum",
+            "mk": "Чамец на изворското езерце кај Св. Наум",
+            "zh": "圣瑙姆泉池上的小船"
+          },
+          "title": "Springs of Lake Ohrid, St. Naum, Macedonia.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "copy": {
         "en": {
           "title": "Saint Naum Springs",
@@ -2733,7 +3070,23 @@
       "map": "Magaro Peak Mount Galicica North Macedonia",
       "source": "https://galicica.org.mk/en/galicica-pateki/kota-10-magaro/",
       "publisher": "National Park Galičica",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/magaro-peak.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Galicica_higest_peak,_Magaro_2255m.jpg",
+          "author": "Liridon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The painted summit marker on Magaro in Galičica National Park",
+            "mk": "Црвено-белата ознака на врвот Магаро на Галичица",
+            "zh": "加利奇察国家公园马加罗峰顶的红白标志"
+          },
+          "title": "Galicica higest peak, Magaro 2255m.jpg",
+          "width": 960,
+          "height": 1280
+        }
+      ],
       "copy": {
         "en": {
           "title": "Magaro Peak in Galičica",
@@ -2853,7 +3206,23 @@
       "map": "Golem Grad Island Lake Prespa North Macedonia",
       "source": "https://galicica.org.mk/en/galicica-atrakcii/island-golem-grad/",
       "publisher": "National Park Galičica",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/golem-grad-island.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ostrovot_Golem_Grad,_Prespa.jpg",
+          "author": "MartinDimitrievski",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "Golem Grad island seen across Lake Prespa",
+            "mk": "Поглед преку Преспанското Езеро кон островот Голем Град",
+            "zh": "隔着普雷斯帕湖望向大格拉德岛"
+          },
+          "title": "Ostrovot Golem Grad, Prespa.jpg",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "copy": {
         "en": {
           "title": "Golem Grad Island in Lake Prespa",
@@ -2973,7 +3342,23 @@
       "map": "Saint Zaum Church Holy Mother of God Zahumska Trpejca Ohrid North Macedonia",
       "source": "https://official.ohrid.gov.mk/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%85%D1%80%D0%B8%D0%B4/",
       "publisher": "Општина Охрид",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/zaum-church.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Manastir_sv._Zaum_-_panoramio_(1).jpg",
+          "author": "vujas",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "The church of Zaum among the trees on the shore of Lake Ohrid",
+            "mk": "Црквата Заум меѓу дрвјата на брегот на Охридското Езеро",
+            "zh": "奥赫里德湖岸林木间的扎乌姆教堂"
+          },
+          "title": "Manastir sv. Zaum - panoramio (1).jpg",
+          "width": 800,
+          "height": 600
+        }
+      ],
       "copy": {
         "en": {
           "title": "Saint Zaum Church near Trpejca",
@@ -3093,7 +3478,23 @@
       "map": "40.959767,20.813695",
       "source": "https://ohride.org/trails/",
       "publisher": "OHRIDE",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/korita-trail.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%88%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%9A%D0%BE%D1%80%D0%B8%D1%82%D0%B0_%D0%BD%D0%B0_%D0%93%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D1%86%D0%B0.jpg",
+          "author": "Ehrlich91",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The stone fountain at Korita on Galičica",
+            "mk": "Камената чешма на Корита на Галичица",
+            "zh": "加利奇察山科里塔的石砌泉水池"
+          },
+          "title": "Чешма на Корита на Галичица.jpg",
+          "width": 960,
+          "height": 1280
+        }
+      ],
       "copy": {
         "en": {
           "title": "Korita Trail in Galičica",
@@ -3213,7 +3614,23 @@
       "map": "Studenchishte Marsh Studencisko Blato Ohrid North Macedonia",
       "source": "https://rsis.ramsar.org/ris/2449",
       "publisher": "Ramsar Sites Information Service",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/studenchishte-marsh.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Studenchishte_Marsh_.jpg",
+          "author": "OhridSponge",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "Wetland vegetation and open water at Studenchishte Marsh",
+            "mk": "Водата и вегетацијата на Студенчишкото Блато",
+            "zh": "斯图登奇什特湿地的植被和水面"
+          },
+          "title": "Studenchishte Marsh .jpg",
+          "width": 960,
+          "height": 540
+        }
+      ],
       "copy": {
         "en": {
           "title": "Studenchishte Marsh in Ohrid",
@@ -3333,7 +3750,23 @@
       "map": "Biljanini Izvori Biljana Springs Ohrid North Macedonia",
       "source": "https://mkd.mk/makedonija/ohrid-sos-inicira-zashtitna-zona-okolu-biljanini-izvori/",
       "publisher": "MKD.mk · Ohrid SOS",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/biljana-springs.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Biljana%27s_Springs_in_Ohrid.jpg",
+          "author": "M4r51n",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "caption": {
+            "en": "The stone-edged basin at Biljana Springs in December",
+            "mk": "Камениот базен на Билјанини Извори во декември",
+            "zh": "十二月比利亚娜泉的石砌泉池"
+          },
+          "title": "Biljana's Springs in Ohrid.jpg",
+          "width": 960,
+          "height": 541
+        }
+      ],
       "copy": {
         "en": {
           "title": "Biljana Springs in Ohrid",
@@ -3573,7 +4006,23 @@
       "map": "Saint Clement the Lesser Mali Sveti Kliment Church Ohrid North Macedonia",
       "source": "https://official.ohrid.gov.mk/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0-%D0%B7%D0%B0-%D0%BE%D1%85%D1%80%D0%B8%D0%B4/",
       "publisher": "Општина Охрид",
-      "photos": [],
+      "photos": [
+        {
+          "url": "/nearby/st-clement-lesser.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mal_Sv._Kliment_01.JPG",
+          "author": "Rašo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "caption": {
+            "en": "The small stone church of St Clement the Lesser among the houses of Ohrid",
+            "mk": "Камената црква Мал Свети Климент меѓу охридските куќи",
+            "zh": "奥赫里德民居间的小圣克利门特石砌教堂"
+          },
+          "title": "Mal Sv. Kliment 01.JPG",
+          "width": 960,
+          "height": 640
+        }
+      ],
       "copy": {
         "en": {
           "title": "Saint Clement the Lesser in Ohrid",
